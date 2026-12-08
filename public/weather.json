@@ -1,69 +1,69 @@
 {
-  "generated_at": "2026-12-06T18:47:34.859831+00:00",
+  "generated_at": "2026-12-08T21:59:19.356775+00:00",
   "resorts": {
     "vail": {
-      "updated_at": "2026-12-06T18:47:23.732760+00:00",
+      "updated_at": "2026-12-08T21:59:09.106663+00:00",
       "source": "Open-Meteo modeled weather",
       "current": {
-        "time": "2026-12-06T11:45",
+        "time": "2026-12-08T14:45",
         "interval": 900,
-        "temperature_2m": 26.1,
-        "relative_humidity_2m": 78,
-        "apparent_temperature": 18.6,
-        "wind_speed_10m": 5.2,
+        "temperature_2m": 26.5,
+        "relative_humidity_2m": 41,
+        "apparent_temperature": 17.0,
+        "wind_speed_10m": 7.4,
         "snowfall": 0.0,
-        "weather_code": 3
+        "weather_code": 0
       },
       "recent_snowfall_24h_in": 0.0,
       "daily": [
         {
-          "date": "2026-12-06",
-          "high_f": 27.1,
-          "low_f": 13.7,
+          "date": "2026-12-08",
+          "high_f": 27.2,
+          "low_f": 8.1,
+          "snowfall_in": 0.0,
+          "weather_code": 1
+        },
+        {
+          "date": "2026-12-09",
+          "high_f": 27.2,
+          "low_f": 14.2,
           "snowfall_in": 0.1,
           "weather_code": 73
         },
         {
-          "date": "2026-12-07",
-          "high_f": 31.1,
-          "low_f": 16.0,
-          "snowfall_in": 0.0,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-08",
-          "high_f": 28.0,
-          "low_f": 3.2,
-          "snowfall_in": 0.0,
-          "weather_code": 2
-        },
-        {
-          "date": "2026-12-09",
-          "high_f": 29.4,
-          "low_f": 4.7,
-          "snowfall_in": 0.0,
-          "weather_code": 71
-        },
-        {
           "date": "2026-12-10",
           "high_f": 35.0,
-          "low_f": 14.8,
+          "low_f": 16.9,
           "snowfall_in": 0.0,
-          "weather_code": 71
+          "weather_code": 3
         },
         {
           "date": "2026-12-11",
-          "high_f": 39.0,
-          "low_f": 15.7,
-          "snowfall_in": 0.0,
-          "weather_code": 3
+          "high_f": 41.6,
+          "low_f": 16.1,
+          "snowfall_in": 0.2,
+          "weather_code": 73
         },
         {
           "date": "2026-12-12",
-          "high_f": 21.7,
-          "low_f": 16.7,
-          "snowfall_in": 0.8,
+          "high_f": 18.8,
+          "low_f": 6.2,
+          "snowfall_in": 0.4,
           "weather_code": 73
+        },
+        {
+          "date": "2026-12-13",
+          "high_f": 17.7,
+          "low_f": -2.1,
+          "snowfall_in": 0.0,
+          "weather_code": 71
+        },
+        {
+          "date": "2026-12-14",
+          "high_f": 16.6,
+          "low_f": 4.3,
+          "snowfall_in": 0.3,
+          "weather_code": 85
         }
       ],
       "base_depth_in": null,
@@ -73,68 +73,68 @@
       "lifts_total": null
     },
     "breckenridge": {
-      "updated_at": "2026-12-06T18:47:24.060443+00:00",
+      "updated_at": "2026-12-08T21:59:09.473640+00:00",
       "source": "Open-Meteo modeled weather",
       "current": {
-        "time": "2026-12-06T11:45",
+        "time": "2026-12-08T14:45",
         "interval": 900,
-        "temperature_2m": 20.2,
-        "relative_humidity_2m": 78,
-        "apparent_temperature": 12.1,
-        "wind_speed_10m": 5.4,
-        "snowfall": 0.028,
-        "weather_code": 73
+        "temperature_2m": 23.3,
+        "relative_humidity_2m": 44,
+        "apparent_temperature": 12.5,
+        "wind_speed_10m": 10.4,
+        "snowfall": 0.0,
+        "weather_code": 0
       },
       "recent_snowfall_24h_in": 0.0,
       "daily": [
         {
-          "date": "2026-12-06",
-          "high_f": 22.5,
-          "low_f": 11.5,
+          "date": "2026-12-08",
+          "high_f": 24.6,
+          "low_f": 3.7,
+          "snowfall_in": 0.0,
+          "weather_code": 1
+        },
+        {
+          "date": "2026-12-09",
+          "high_f": 22.7,
+          "low_f": 8.7,
           "snowfall_in": 0.2,
           "weather_code": 73
         },
         {
-          "date": "2026-12-07",
-          "high_f": 28.5,
-          "low_f": 9.9,
-          "snowfall_in": 0.0,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-08",
-          "high_f": 25.6,
-          "low_f": -3.8,
-          "snowfall_in": 0.0,
-          "weather_code": 45
-        },
-        {
-          "date": "2026-12-09",
-          "high_f": 26.9,
-          "low_f": -2.8,
-          "snowfall_in": 0.0,
-          "weather_code": 85
-        },
-        {
           "date": "2026-12-10",
-          "high_f": 33.0,
-          "low_f": 9.9,
+          "high_f": 32.7,
+          "low_f": 10.4,
           "snowfall_in": 0.0,
-          "weather_code": 3
+          "weather_code": 2
         },
         {
           "date": "2026-12-11",
-          "high_f": 37.0,
-          "low_f": 10.3,
+          "high_f": 38.1,
+          "low_f": 11.3,
           "snowfall_in": 0.0,
-          "weather_code": 3
+          "weather_code": 71
         },
         {
           "date": "2026-12-12",
-          "high_f": 21.1,
-          "low_f": 10.6,
-          "snowfall_in": 0.7,
+          "high_f": 16.8,
+          "low_f": 1.2,
+          "snowfall_in": 0.1,
           "weather_code": 73
+        },
+        {
+          "date": "2026-12-13",
+          "high_f": 14.8,
+          "low_f": -6.1,
+          "snowfall_in": 0.0,
+          "weather_code": 71
+        },
+        {
+          "date": "2026-12-14",
+          "high_f": 12.6,
+          "low_f": -3.0,
+          "snowfall_in": 0.1,
+          "weather_code": 71
         }
       ],
       "base_depth_in": null,
@@ -144,68 +144,68 @@
       "lifts_total": null
     },
     "keystone": {
-      "updated_at": "2026-12-06T18:47:24.391781+00:00",
+      "updated_at": "2026-12-08T21:59:09.839742+00:00",
       "source": "Open-Meteo modeled weather",
       "current": {
-        "time": "2026-12-06T11:45",
+        "time": "2026-12-08T14:45",
         "interval": 900,
-        "temperature_2m": 21.1,
-        "relative_humidity_2m": 85,
-        "apparent_temperature": 13.4,
-        "wind_speed_10m": 5.0,
-        "snowfall": 0.028,
-        "weather_code": 73
+        "temperature_2m": 22.6,
+        "relative_humidity_2m": 42,
+        "apparent_temperature": 12.3,
+        "wind_speed_10m": 8.7,
+        "snowfall": 0.0,
+        "weather_code": 0
       },
       "recent_snowfall_24h_in": 0.0,
       "daily": [
         {
-          "date": "2026-12-06",
+          "date": "2026-12-08",
           "high_f": 23.5,
-          "low_f": 11.0,
+          "low_f": 4.5,
+          "snowfall_in": 0.0,
+          "weather_code": 1
+        },
+        {
+          "date": "2026-12-09",
+          "high_f": 23.5,
+          "low_f": 10.4,
           "snowfall_in": 0.1,
           "weather_code": 73
         },
         {
-          "date": "2026-12-07",
-          "high_f": 28.2,
-          "low_f": 12.2,
-          "snowfall_in": 0.0,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-08",
-          "high_f": 25.8,
-          "low_f": -1.1,
-          "snowfall_in": 0.0,
-          "weather_code": 45
-        },
-        {
-          "date": "2026-12-09",
-          "high_f": 26.8,
-          "low_f": 0.7,
-          "snowfall_in": 0.1,
-          "weather_code": 85
-        },
-        {
           "date": "2026-12-10",
-          "high_f": 32.9,
-          "low_f": 13.6,
+          "high_f": 33.2,
+          "low_f": 13.9,
           "snowfall_in": 0.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-11",
-          "high_f": 36.4,
-          "low_f": 11.7,
+          "high_f": 38.1,
+          "low_f": 13.2,
           "snowfall_in": 0.0,
-          "weather_code": 3
+          "weather_code": 71
         },
         {
           "date": "2026-12-12",
-          "high_f": 21.5,
-          "low_f": 11.1,
-          "snowfall_in": 0.6,
+          "high_f": 16.2,
+          "low_f": -3.2,
+          "snowfall_in": 0.1,
           "weather_code": 73
+        },
+        {
+          "date": "2026-12-13",
+          "high_f": 13.8,
+          "low_f": -8.0,
+          "snowfall_in": 0.1,
+          "weather_code": 71
+        },
+        {
+          "date": "2026-12-14",
+          "high_f": 12.5,
+          "low_f": -2.3,
+          "snowfall_in": 0.2,
+          "weather_code": 71
         }
       ],
       "base_depth_in": null,
@@ -215,68 +215,68 @@
       "lifts_total": null
     },
     "steamboat": {
-      "updated_at": "2026-12-06T18:47:24.721325+00:00",
+      "updated_at": "2026-12-08T21:59:10.207256+00:00",
       "source": "Open-Meteo modeled weather",
       "current": {
-        "time": "2026-12-06T11:45",
+        "time": "2026-12-08T14:45",
         "interval": 900,
-        "temperature_2m": 28.0,
-        "relative_humidity_2m": 84,
-        "apparent_temperature": 22.0,
-        "wind_speed_10m": 2.6,
+        "temperature_2m": 25.4,
+        "relative_humidity_2m": 61,
+        "apparent_temperature": 18.4,
+        "wind_speed_10m": 2.7,
         "snowfall": 0.0,
-        "weather_code": 2
+        "weather_code": 0
       },
       "recent_snowfall_24h_in": 0.0,
       "daily": [
         {
-          "date": "2026-12-06",
-          "high_f": 32.5,
-          "low_f": 19.4,
-          "snowfall_in": 0.0,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-07",
-          "high_f": 30.8,
-          "low_f": 17.9,
-          "snowfall_in": 0.0,
-          "weather_code": 3
-        },
-        {
           "date": "2026-12-08",
-          "high_f": 26.2,
-          "low_f": 14.0,
+          "high_f": 25.9,
+          "low_f": 10.1,
           "snowfall_in": 0.0,
-          "weather_code": 3
+          "weather_code": 45
         },
         {
           "date": "2026-12-09",
-          "high_f": 28.3,
-          "low_f": 16.5,
-          "snowfall_in": 0.1,
+          "high_f": 29.4,
+          "low_f": 21.4,
+          "snowfall_in": 0.2,
           "weather_code": 73
         },
         {
           "date": "2026-12-10",
-          "high_f": 35.8,
-          "low_f": 24.4,
+          "high_f": 34.8,
+          "low_f": 22.8,
+          "snowfall_in": 0.0,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-11",
+          "high_f": 37.0,
+          "low_f": 18.5,
+          "snowfall_in": 0.3,
+          "weather_code": 85
+        },
+        {
+          "date": "2026-12-12",
+          "high_f": 21.4,
+          "low_f": 5.1,
           "snowfall_in": 0.1,
           "weather_code": 73
         },
         {
-          "date": "2026-12-11",
-          "high_f": 38.3,
-          "low_f": 21.6,
-          "snowfall_in": 0.2,
-          "weather_code": 73
+          "date": "2026-12-13",
+          "high_f": 18.4,
+          "low_f": 3.8,
+          "snowfall_in": 0.0,
+          "weather_code": 71
         },
         {
-          "date": "2026-12-12",
-          "high_f": 22.3,
-          "low_f": 18.4,
-          "snowfall_in": 0.2,
-          "weather_code": 73
+          "date": "2026-12-14",
+          "high_f": 20.3,
+          "low_f": 13.3,
+          "snowfall_in": 0.4,
+          "weather_code": 85
         }
       ],
       "base_depth_in": null,
@@ -286,68 +286,68 @@
       "lifts_total": null
     },
     "aspen-snowmass": {
-      "updated_at": "2026-12-06T18:47:25.047950+00:00",
+      "updated_at": "2026-12-08T21:59:10.573867+00:00",
       "source": "Open-Meteo modeled weather",
       "current": {
-        "time": "2026-12-06T11:45",
+        "time": "2026-12-08T14:45",
         "interval": 900,
-        "temperature_2m": 26.0,
-        "relative_humidity_2m": 64,
-        "apparent_temperature": 19.8,
-        "wind_speed_10m": 1.1,
+        "temperature_2m": 23.9,
+        "relative_humidity_2m": 54,
+        "apparent_temperature": 17.0,
+        "wind_speed_10m": 1.6,
         "snowfall": 0.0,
-        "weather_code": 3
+        "weather_code": 0
       },
       "recent_snowfall_24h_in": 0.0,
       "daily": [
         {
-          "date": "2026-12-06",
-          "high_f": 27.1,
-          "low_f": 15.1,
-          "snowfall_in": 0.0,
-          "weather_code": 71
-        },
-        {
-          "date": "2026-12-07",
-          "high_f": 29.1,
-          "low_f": 17.7,
-          "snowfall_in": 0.0,
-          "weather_code": 3
-        },
-        {
           "date": "2026-12-08",
-          "high_f": 27.7,
-          "low_f": 9.0,
+          "high_f": 24.4,
+          "low_f": 6.8,
           "snowfall_in": 0.0,
           "weather_code": 0
         },
         {
           "date": "2026-12-09",
-          "high_f": 33.8,
-          "low_f": 11.8,
+          "high_f": 27.6,
+          "low_f": 15.1,
           "snowfall_in": 0.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-10",
-          "high_f": 39.5,
-          "low_f": 18.7,
+          "high_f": 38.3,
+          "low_f": 19.1,
           "snowfall_in": 0.0,
-          "weather_code": 3
+          "weather_code": 0
         },
         {
           "date": "2026-12-11",
-          "high_f": 42.1,
-          "low_f": 20.7,
-          "snowfall_in": 0.0,
-          "weather_code": 2
+          "high_f": 44.2,
+          "low_f": 22.3,
+          "snowfall_in": 0.1,
+          "weather_code": 73
         },
         {
           "date": "2026-12-12",
-          "high_f": 25.5,
-          "low_f": 16.9,
-          "snowfall_in": 1.3,
+          "high_f": 24.2,
+          "low_f": 13.7,
+          "snowfall_in": 0.2,
           "weather_code": 73
+        },
+        {
+          "date": "2026-12-13",
+          "high_f": 20.9,
+          "low_f": 6.4,
+          "snowfall_in": 0.2,
+          "weather_code": 85
+        },
+        {
+          "date": "2026-12-14",
+          "high_f": 21.8,
+          "low_f": 6.8,
+          "snowfall_in": 0.0,
+          "weather_code": 71
         }
       ],
       "base_depth_in": null,
@@ -357,68 +357,68 @@
       "lifts_total": null
     },
     "telluride": {
-      "updated_at": "2026-12-06T18:47:25.379379+00:00",
+      "updated_at": "2026-12-08T21:59:10.939180+00:00",
       "source": "Open-Meteo modeled weather",
       "current": {
-        "time": "2026-12-06T11:45",
+        "time": "2026-12-08T14:45",
         "interval": 900,
-        "temperature_2m": 23.7,
-        "relative_humidity_2m": 65,
-        "apparent_temperature": 15.7,
-        "wind_speed_10m": 5.3,
+        "temperature_2m": 28.9,
+        "relative_humidity_2m": 29,
+        "apparent_temperature": 21.6,
+        "wind_speed_10m": 1.4,
         "snowfall": 0.0,
         "weather_code": 0
       },
       "recent_snowfall_24h_in": 0.0,
       "daily": [
         {
-          "date": "2026-12-06",
-          "high_f": 27.5,
-          "low_f": 11.3,
-          "snowfall_in": 0.0,
-          "weather_code": 71
-        },
-        {
-          "date": "2026-12-07",
-          "high_f": 26.8,
-          "low_f": 13.6,
-          "snowfall_in": 0.1,
-          "weather_code": 73
-        },
-        {
           "date": "2026-12-08",
-          "high_f": 26.7,
-          "low_f": 8.9,
+          "high_f": 29.1,
+          "low_f": 14.0,
           "snowfall_in": 0.0,
           "weather_code": 0
         },
         {
           "date": "2026-12-09",
-          "high_f": 35.2,
-          "low_f": 12.2,
+          "high_f": 33.0,
+          "low_f": 16.0,
           "snowfall_in": 0.0,
-          "weather_code": 2
+          "weather_code": 0
         },
         {
           "date": "2026-12-10",
-          "high_f": 40.3,
-          "low_f": 21.2,
+          "high_f": 39.9,
+          "low_f": 20.9,
           "snowfall_in": 0.0,
           "weather_code": 0
         },
         {
           "date": "2026-12-11",
-          "high_f": 41.1,
-          "low_f": 22.5,
+          "high_f": 41.5,
+          "low_f": 19.8,
           "snowfall_in": 0.0,
-          "weather_code": 2
+          "weather_code": 3
         },
         {
           "date": "2026-12-12",
-          "high_f": 30.9,
-          "low_f": 19.4,
-          "snowfall_in": 0.2,
+          "high_f": 23.4,
+          "low_f": 9.0,
+          "snowfall_in": 0.6,
           "weather_code": 85
+        },
+        {
+          "date": "2026-12-13",
+          "high_f": 21.2,
+          "low_f": 3.8,
+          "snowfall_in": 0.3,
+          "weather_code": 85
+        },
+        {
+          "date": "2026-12-14",
+          "high_f": 21.4,
+          "low_f": 2.8,
+          "snowfall_in": 0.0,
+          "weather_code": 3
         }
       ],
       "base_depth_in": null,
@@ -428,68 +428,68 @@
       "lifts_total": null
     },
     "park-city": {
-      "updated_at": "2026-12-06T18:47:25.706881+00:00",
+      "updated_at": "2026-12-08T21:59:11.303936+00:00",
       "source": "Open-Meteo modeled weather",
       "current": {
-        "time": "2026-12-06T11:45",
+        "time": "2026-12-08T14:45",
         "interval": 900,
-        "temperature_2m": 26.3,
-        "relative_humidity_2m": 75,
-        "apparent_temperature": 19.3,
-        "wind_speed_10m": 3.8,
+        "temperature_2m": 26.2,
+        "relative_humidity_2m": 86,
+        "apparent_temperature": 19.7,
+        "wind_speed_10m": 3.5,
         "snowfall": 0.0,
-        "weather_code": 0
+        "weather_code": 3
       },
-      "recent_snowfall_24h_in": 0.1,
+      "recent_snowfall_24h_in": 0.0,
       "daily": [
         {
-          "date": "2026-12-06",
-          "high_f": 27.1,
-          "low_f": 18.2,
-          "snowfall_in": 0.0,
-          "weather_code": 1
-        },
-        {
-          "date": "2026-12-07",
-          "high_f": 28.4,
-          "low_f": 16.8,
-          "snowfall_in": 0.0,
-          "weather_code": 2
-        },
-        {
           "date": "2026-12-08",
-          "high_f": 27.9,
-          "low_f": 14.2,
-          "snowfall_in": 0.0,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-09",
-          "high_f": 34.7,
-          "low_f": 20.3,
-          "snowfall_in": 0.0,
-          "weather_code": 71
-        },
-        {
-          "date": "2026-12-10",
-          "high_f": 40.7,
-          "low_f": 26.1,
+          "high_f": 26.3,
+          "low_f": 14.0,
           "snowfall_in": 0.0,
           "weather_code": 45
         },
         {
+          "date": "2026-12-09",
+          "high_f": 33.0,
+          "low_f": 20.0,
+          "snowfall_in": 0.0,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-10",
+          "high_f": 42.0,
+          "low_f": 23.3,
+          "snowfall_in": 0.0,
+          "weather_code": 2
+        },
+        {
           "date": "2026-12-11",
-          "high_f": 34.7,
-          "low_f": 18.8,
+          "high_f": 32.3,
+          "low_f": 18.0,
+          "snowfall_in": 0.4,
+          "weather_code": 85
+        },
+        {
+          "date": "2026-12-12",
+          "high_f": 19.9,
+          "low_f": 10.3,
+          "snowfall_in": 0.5,
+          "weather_code": 85
+        },
+        {
+          "date": "2026-12-13",
+          "high_f": 21.5,
+          "low_f": 8.8,
           "snowfall_in": 0.1,
           "weather_code": 71
         },
         {
-          "date": "2026-12-12",
-          "high_f": 22.5,
-          "low_f": 12.6,
-          "snowfall_in": 0.1,
-          "weather_code": 85
+          "date": "2026-12-14",
+          "high_f": 22.0,
+          "low_f": 9.7,
+          "snowfall_in": 0.0,
+          "weather_code": 3
         }
       ],
       "base_depth_in": null,
@@ -499,68 +499,68 @@
       "lifts_total": null
     },
     "snowbird": {
-      "updated_at": "2026-12-06T18:47:26.036822+00:00",
+      "updated_at": "2026-12-08T21:59:11.671803+00:00",
       "source": "Open-Meteo modeled weather",
       "current": {
-        "time": "2026-12-06T11:45",
+        "time": "2026-12-08T14:45",
         "interval": 900,
         "temperature_2m": 24.8,
-        "relative_humidity_2m": 83,
-        "apparent_temperature": 17.9,
-        "wind_speed_10m": 4.0,
+        "relative_humidity_2m": 93,
+        "apparent_temperature": 17.8,
+        "wind_speed_10m": 4.7,
         "snowfall": 0.0,
-        "weather_code": 0
+        "weather_code": 1
       },
-      "recent_snowfall_24h_in": 0.8,
+      "recent_snowfall_24h_in": 0.0,
       "daily": [
         {
-          "date": "2026-12-06",
-          "high_f": 26.5,
-          "low_f": 13.7,
+          "date": "2026-12-08",
+          "high_f": 26.1,
+          "low_f": 8.8,
           "snowfall_in": 0.0,
           "weather_code": 45
         },
         {
-          "date": "2026-12-07",
-          "high_f": 29.0,
-          "low_f": 13.7,
-          "snowfall_in": 0.0,
-          "weather_code": 2
-        },
-        {
-          "date": "2026-12-08",
-          "high_f": 23.3,
-          "low_f": 7.9,
+          "date": "2026-12-09",
+          "high_f": 30.9,
+          "low_f": 20.9,
           "snowfall_in": 0.0,
           "weather_code": 3
         },
         {
-          "date": "2026-12-09",
-          "high_f": 29.3,
-          "low_f": 15.8,
-          "snowfall_in": 0.2,
-          "weather_code": 73
-        },
-        {
           "date": "2026-12-10",
-          "high_f": 35.7,
-          "low_f": 20.2,
+          "high_f": 37.0,
+          "low_f": 22.3,
           "snowfall_in": 0.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-11",
-          "high_f": 30.0,
-          "low_f": 12.2,
-          "snowfall_in": 0.1,
-          "weather_code": 71
+          "high_f": 31.4,
+          "low_f": 12.8,
+          "snowfall_in": 0.4,
+          "weather_code": 85
         },
         {
           "date": "2026-12-12",
-          "high_f": 17.3,
-          "low_f": 7.3,
-          "snowfall_in": 0.0,
-          "weather_code": 3
+          "high_f": 15.6,
+          "low_f": 4.2,
+          "snowfall_in": 0.3,
+          "weather_code": 85
+        },
+        {
+          "date": "2026-12-13",
+          "high_f": 15.5,
+          "low_f": 2.8,
+          "snowfall_in": 0.2,
+          "weather_code": 73
+        },
+        {
+          "date": "2026-12-14",
+          "high_f": 17.2,
+          "low_f": 3.0,
+          "snowfall_in": 0.1,
+          "weather_code": 71
         }
       ],
       "base_depth_in": null,
@@ -570,68 +570,68 @@
       "lifts_total": null
     },
     "alta": {
-      "updated_at": "2026-12-06T18:47:26.369454+00:00",
+      "updated_at": "2026-12-08T21:59:12.038718+00:00",
       "source": "Open-Meteo modeled weather",
       "current": {
-        "time": "2026-12-06T11:45",
+        "time": "2026-12-08T14:45",
         "interval": 900,
-        "temperature_2m": 24.5,
-        "relative_humidity_2m": 44,
-        "apparent_temperature": 15.6,
-        "wind_speed_10m": 6.1,
+        "temperature_2m": 24.4,
+        "relative_humidity_2m": 80,
+        "apparent_temperature": 16.8,
+        "wind_speed_10m": 5.4,
         "snowfall": 0.0,
-        "weather_code": 0
+        "weather_code": 1
       },
-      "recent_snowfall_24h_in": 0.5,
+      "recent_snowfall_24h_in": 0.0,
       "daily": [
         {
-          "date": "2026-12-06",
-          "high_f": 25.5,
-          "low_f": 7.6,
+          "date": "2026-12-08",
+          "high_f": 24.8,
+          "low_f": 6.9,
           "snowfall_in": 0.0,
           "weather_code": 45
         },
         {
-          "date": "2026-12-07",
-          "high_f": 27.2,
-          "low_f": 10.5,
+          "date": "2026-12-09",
+          "high_f": 28.0,
+          "low_f": 18.2,
+          "snowfall_in": 0.0,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-10",
+          "high_f": 34.2,
+          "low_f": 18.0,
           "snowfall_in": 0.0,
           "weather_code": 2
         },
         {
-          "date": "2026-12-08",
-          "high_f": 20.5,
-          "low_f": 5.2,
-          "snowfall_in": 0.0,
-          "weather_code": 3
+          "date": "2026-12-11",
+          "high_f": 28.7,
+          "low_f": 10.0,
+          "snowfall_in": 0.4,
+          "weather_code": 85
         },
         {
-          "date": "2026-12-09",
-          "high_f": 26.6,
-          "low_f": 13.0,
+          "date": "2026-12-12",
+          "high_f": 12.8,
+          "low_f": 1.5,
+          "snowfall_in": 0.3,
+          "weather_code": 85
+        },
+        {
+          "date": "2026-12-13",
+          "high_f": 12.8,
+          "low_f": 0.0,
           "snowfall_in": 0.2,
           "weather_code": 73
         },
         {
-          "date": "2026-12-10",
-          "high_f": 33.0,
-          "low_f": 17.4,
-          "snowfall_in": 0.0,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-11",
-          "high_f": 27.2,
-          "low_f": 9.4,
+          "date": "2026-12-14",
+          "high_f": 14.5,
+          "low_f": 0.2,
           "snowfall_in": 0.1,
           "weather_code": 71
-        },
-        {
-          "date": "2026-12-12",
-          "high_f": 14.6,
-          "low_f": 4.6,
-          "snowfall_in": 0.0,
-          "weather_code": 3
         }
       ],
       "base_depth_in": null,
@@ -641,68 +641,68 @@
       "lifts_total": null
     },
     "deer-valley": {
-      "updated_at": "2026-12-06T18:47:26.696196+00:00",
+      "updated_at": "2026-12-08T21:59:13.497902+00:00",
       "source": "Open-Meteo modeled weather",
       "current": {
-        "time": "2026-12-06T11:45",
+        "time": "2026-12-08T14:45",
         "interval": 900,
-        "temperature_2m": 27.1,
-        "relative_humidity_2m": 68,
-        "apparent_temperature": 19.0,
-        "wind_speed_10m": 6.0,
+        "temperature_2m": 26.7,
+        "relative_humidity_2m": 82,
+        "apparent_temperature": 21.3,
+        "wind_speed_10m": 0.7,
         "snowfall": 0.0,
-        "weather_code": 0
+        "weather_code": 3
       },
-      "recent_snowfall_24h_in": 0.1,
+      "recent_snowfall_24h_in": 0.0,
       "daily": [
         {
-          "date": "2026-12-06",
-          "high_f": 28.7,
-          "low_f": 16.9,
-          "snowfall_in": 0.0,
-          "weather_code": 1
-        },
-        {
-          "date": "2026-12-07",
-          "high_f": 30.0,
-          "low_f": 17.5,
-          "snowfall_in": 0.0,
-          "weather_code": 1
-        },
-        {
           "date": "2026-12-08",
-          "high_f": 26.7,
-          "low_f": 6.3,
+          "high_f": 27.4,
+          "low_f": 15.7,
+          "snowfall_in": 0.0,
+          "weather_code": 45
+        },
+        {
+          "date": "2026-12-09",
+          "high_f": 33.4,
+          "low_f": 21.4,
           "snowfall_in": 0.0,
           "weather_code": 3
         },
         {
-          "date": "2026-12-09",
-          "high_f": 32.7,
-          "low_f": 10.7,
-          "snowfall_in": 0.0,
-          "weather_code": 71
-        },
-        {
           "date": "2026-12-10",
-          "high_f": 35.2,
-          "low_f": 19.5,
+          "high_f": 35.8,
+          "low_f": 23.2,
           "snowfall_in": 0.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-11",
-          "high_f": 35.0,
-          "low_f": 17.7,
+          "high_f": 34.5,
+          "low_f": 16.3,
           "snowfall_in": 0.0,
-          "weather_code": 45
+          "weather_code": 71
         },
         {
           "date": "2026-12-12",
-          "high_f": 21.7,
-          "low_f": 10.7,
-          "snowfall_in": 0.1,
+          "high_f": 23.0,
+          "low_f": 10.2,
+          "snowfall_in": 0.0,
           "weather_code": 85
+        },
+        {
+          "date": "2026-12-13",
+          "high_f": 20.4,
+          "low_f": 9.4,
+          "snowfall_in": 0.1,
+          "weather_code": 73
+        },
+        {
+          "date": "2026-12-14",
+          "high_f": 22.7,
+          "low_f": 7.9,
+          "snowfall_in": 0.0,
+          "weather_code": 3
         }
       ],
       "base_depth_in": null,
@@ -712,68 +712,68 @@
       "lifts_total": null
     },
     "jackson-hole": {
-      "updated_at": "2026-12-06T18:47:27.027260+00:00",
+      "updated_at": "2026-12-08T21:59:13.931609+00:00",
       "source": "Open-Meteo modeled weather",
       "current": {
-        "time": "2026-12-06T11:45",
+        "time": "2026-12-08T14:45",
         "interval": 900,
-        "temperature_2m": 23.3,
-        "relative_humidity_2m": 76,
-        "apparent_temperature": 16.7,
-        "wind_speed_10m": 2.4,
+        "temperature_2m": 28.0,
+        "relative_humidity_2m": 81,
+        "apparent_temperature": 22.6,
+        "wind_speed_10m": 0.8,
         "snowfall": 0.0,
-        "weather_code": 0
+        "weather_code": 3
       },
       "recent_snowfall_24h_in": 0.0,
       "daily": [
         {
-          "date": "2026-12-06",
-          "high_f": 28.0,
-          "low_f": 9.3,
-          "snowfall_in": 0.0,
-          "weather_code": 45
-        },
-        {
-          "date": "2026-12-07",
-          "high_f": 28.0,
-          "low_f": 4.5,
-          "snowfall_in": 0.0,
-          "weather_code": 45
-        },
-        {
           "date": "2026-12-08",
-          "high_f": 25.1,
-          "low_f": 10.8,
+          "high_f": 29.0,
+          "low_f": 7.9,
           "snowfall_in": 0.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-09",
-          "high_f": 31.4,
-          "low_f": 17.2,
-          "snowfall_in": 1.3,
-          "weather_code": 75
+          "high_f": 32.0,
+          "low_f": 22.0,
+          "snowfall_in": 0.3,
+          "weather_code": 73
         },
         {
           "date": "2026-12-10",
-          "high_f": 34.5,
-          "low_f": 27.2,
-          "snowfall_in": 0.5,
-          "weather_code": 73
+          "high_f": 36.5,
+          "low_f": 24.0,
+          "snowfall_in": 0.0,
+          "weather_code": 51
         },
         {
           "date": "2026-12-11",
           "high_f": 32.9,
-          "low_f": 17.1,
-          "snowfall_in": 1.1,
+          "low_f": 14.6,
+          "snowfall_in": 0.8,
           "weather_code": 85
         },
         {
           "date": "2026-12-12",
-          "high_f": 19.7,
-          "low_f": -0.5,
-          "snowfall_in": 0.2,
+          "high_f": 18.8,
+          "low_f": 0.3,
+          "snowfall_in": 0.3,
           "weather_code": 85
+        },
+        {
+          "date": "2026-12-13",
+          "high_f": 17.9,
+          "low_f": 2.3,
+          "snowfall_in": 0.5,
+          "weather_code": 73
+        },
+        {
+          "date": "2026-12-14",
+          "high_f": 20.5,
+          "low_f": 3.1,
+          "snowfall_in": 0.2,
+          "weather_code": 71
         }
       ],
       "base_depth_in": null,
@@ -783,68 +783,68 @@
       "lifts_total": null
     },
     "grand-targhee": {
-      "updated_at": "2026-12-06T18:47:28.417553+00:00",
+      "updated_at": "2026-12-08T21:59:14.301490+00:00",
       "source": "Open-Meteo modeled weather",
       "current": {
-        "time": "2026-12-06T11:45",
+        "time": "2026-12-08T14:45",
         "interval": 900,
-        "temperature_2m": 25.6,
-        "relative_humidity_2m": 48,
-        "apparent_temperature": 18.6,
-        "wind_speed_10m": 1.7,
+        "temperature_2m": 19.7,
+        "relative_humidity_2m": 95,
+        "apparent_temperature": 11.7,
+        "wind_speed_10m": 6.2,
         "snowfall": 0.0,
-        "weather_code": 0
+        "weather_code": 3
       },
-      "recent_snowfall_24h_in": 0.0,
+      "recent_snowfall_24h_in": 0.1,
       "daily": [
         {
-          "date": "2026-12-06",
-          "high_f": 27.0,
-          "low_f": 13.1,
-          "snowfall_in": 0.0,
-          "weather_code": 1
-        },
-        {
-          "date": "2026-12-07",
-          "high_f": 24.1,
-          "low_f": 10.9,
-          "snowfall_in": 0.0,
-          "weather_code": 45
-        },
-        {
           "date": "2026-12-08",
-          "high_f": 18.8,
-          "low_f": 5.1,
-          "snowfall_in": 0.0,
-          "weather_code": 45
+          "high_f": 19.8,
+          "low_f": 9.2,
+          "snowfall_in": 0.1,
+          "weather_code": 73
         },
         {
           "date": "2026-12-09",
-          "high_f": 25.3,
-          "low_f": 12.0,
-          "snowfall_in": 1.0,
+          "high_f": 24.7,
+          "low_f": 18.4,
+          "snowfall_in": 0.1,
           "weather_code": 73
         },
         {
           "date": "2026-12-10",
-          "high_f": 29.7,
-          "low_f": 23.8,
-          "snowfall_in": 0.5,
-          "weather_code": 73
+          "high_f": 31.9,
+          "low_f": 21.1,
+          "snowfall_in": 0.0,
+          "weather_code": 45
         },
         {
           "date": "2026-12-11",
-          "high_f": 28.3,
-          "low_f": 9.1,
-          "snowfall_in": 0.9,
+          "high_f": 26.4,
+          "low_f": 9.4,
+          "snowfall_in": 0.7,
           "weather_code": 85
         },
         {
           "date": "2026-12-12",
-          "high_f": 13.6,
-          "low_f": -3.9,
+          "high_f": 13.1,
+          "low_f": -2.9,
           "snowfall_in": 0.2,
           "weather_code": 85
+        },
+        {
+          "date": "2026-12-13",
+          "high_f": 11.6,
+          "low_f": -2.3,
+          "snowfall_in": 0.5,
+          "weather_code": 73
+        },
+        {
+          "date": "2026-12-14",
+          "high_f": 14.0,
+          "low_f": 0.3,
+          "snowfall_in": 0.3,
+          "weather_code": 73
         }
       ],
       "base_depth_in": null,
@@ -854,67 +854,67 @@
       "lifts_total": null
     },
     "big-sky": {
-      "updated_at": "2026-12-06T18:47:28.747661+00:00",
+      "updated_at": "2026-12-08T21:59:14.668801+00:00",
       "source": "Open-Meteo modeled weather",
       "current": {
-        "time": "2026-12-06T11:45",
+        "time": "2026-12-08T14:45",
         "interval": 900,
-        "temperature_2m": 27.9,
-        "relative_humidity_2m": 25,
-        "apparent_temperature": 20.7,
-        "wind_speed_10m": 0.8,
+        "temperature_2m": 33.1,
+        "relative_humidity_2m": 53,
+        "apparent_temperature": 22.2,
+        "wind_speed_10m": 12.8,
         "snowfall": 0.0,
-        "weather_code": 0
+        "weather_code": 2
       },
       "recent_snowfall_24h_in": 0.0,
       "daily": [
         {
-          "date": "2026-12-06",
-          "high_f": 32.8,
-          "low_f": 9.0,
-          "snowfall_in": 0.0,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-07",
-          "high_f": 29.8,
-          "low_f": 15.5,
-          "snowfall_in": 0.0,
-          "weather_code": 3
-        },
-        {
           "date": "2026-12-08",
-          "high_f": 26.2,
-          "low_f": 8.2,
+          "high_f": 34.4,
+          "low_f": 14.5,
           "snowfall_in": 0.0,
-          "weather_code": 45
+          "weather_code": 71
         },
         {
           "date": "2026-12-09",
-          "high_f": 29.0,
-          "low_f": 17.5,
-          "snowfall_in": 0.5,
+          "high_f": 30.1,
+          "low_f": 20.9,
+          "snowfall_in": 0.2,
           "weather_code": 75
         },
         {
           "date": "2026-12-10",
-          "high_f": 31.6,
-          "low_f": 17.4,
+          "high_f": 32.1,
+          "low_f": 18.0,
           "snowfall_in": 0.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-11",
-          "high_f": 23.7,
-          "low_f": 8.2,
-          "snowfall_in": 1.1,
+          "high_f": 21.1,
+          "low_f": 10.9,
+          "snowfall_in": 0.7,
           "weather_code": 86
         },
         {
           "date": "2026-12-12",
-          "high_f": 15.5,
-          "low_f": 3.5,
-          "snowfall_in": 0.2,
+          "high_f": 14.2,
+          "low_f": -0.8,
+          "snowfall_in": 0.3,
+          "weather_code": 85
+        },
+        {
+          "date": "2026-12-13",
+          "high_f": 14.7,
+          "low_f": -3.2,
+          "snowfall_in": 0.5,
+          "weather_code": 73
+        },
+        {
+          "date": "2026-12-14",
+          "high_f": 18.7,
+          "low_f": -0.1,
+          "snowfall_in": 0.1,
           "weather_code": 71
         }
       ],
@@ -925,68 +925,68 @@
       "lifts_total": null
     },
     "sun-valley": {
-      "updated_at": "2026-12-06T18:47:29.078758+00:00",
+      "updated_at": "2026-12-08T21:59:15.033524+00:00",
       "source": "Open-Meteo modeled weather",
       "current": {
-        "time": "2026-12-06T11:45",
+        "time": "2026-12-08T14:45",
         "interval": 900,
-        "temperature_2m": 28.2,
-        "relative_humidity_2m": 51,
-        "apparent_temperature": 21.0,
-        "wind_speed_10m": 2.7,
+        "temperature_2m": 28.9,
+        "relative_humidity_2m": 93,
+        "apparent_temperature": 21.5,
+        "wind_speed_10m": 6.7,
         "snowfall": 0.0,
-        "weather_code": 0
+        "weather_code": 3
       },
       "recent_snowfall_24h_in": 0.0,
       "daily": [
         {
-          "date": "2026-12-06",
-          "high_f": 30.6,
-          "low_f": 14.4,
-          "snowfall_in": 0.0,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-07",
-          "high_f": 29.4,
-          "low_f": 19.6,
-          "snowfall_in": 0.0,
-          "weather_code": 3
-        },
-        {
           "date": "2026-12-08",
-          "high_f": 32.5,
-          "low_f": 14.8,
-          "snowfall_in": 0.0,
-          "weather_code": 3
+          "high_f": 28.9,
+          "low_f": 16.7,
+          "snowfall_in": 0.1,
+          "weather_code": 73
         },
         {
           "date": "2026-12-09",
-          "high_f": 38.9,
-          "low_f": 20.9,
+          "high_f": 34.9,
+          "low_f": 23.5,
           "snowfall_in": 0.0,
-          "weather_code": 45
+          "weather_code": 3
         },
         {
           "date": "2026-12-10",
-          "high_f": 37.2,
-          "low_f": 23.4,
+          "high_f": 38.1,
+          "low_f": 19.3,
           "snowfall_in": 0.0,
-          "weather_code": 45
+          "weather_code": 3
         },
         {
           "date": "2026-12-11",
-          "high_f": 30.2,
-          "low_f": 9.0,
-          "snowfall_in": 0.2,
-          "weather_code": 85
+          "high_f": 27.6,
+          "low_f": 10.1,
+          "snowfall_in": 0.0,
+          "weather_code": 71
         },
         {
           "date": "2026-12-12",
-          "high_f": 24.8,
-          "low_f": 7.6,
+          "high_f": 25.2,
+          "low_f": 8.5,
           "snowfall_in": 0.0,
-          "weather_code": 51
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-13",
+          "high_f": 28.5,
+          "low_f": 9.0,
+          "snowfall_in": 0.0,
+          "weather_code": 71
+        },
+        {
+          "date": "2026-12-14",
+          "high_f": 25.9,
+          "low_f": 11.0,
+          "snowfall_in": 0.0,
+          "weather_code": 1
         }
       ],
       "base_depth_in": null,
@@ -996,68 +996,68 @@
       "lifts_total": null
     },
     "schweitzer": {
-      "updated_at": "2026-12-06T18:47:29.407476+00:00",
+      "updated_at": "2026-12-08T21:59:15.398548+00:00",
       "source": "Open-Meteo modeled weather",
       "current": {
-        "time": "2026-12-06T10:45",
+        "time": "2026-12-08T13:45",
         "interval": 900,
-        "temperature_2m": 29.9,
-        "relative_humidity_2m": 92,
-        "apparent_temperature": 23.0,
-        "wind_speed_10m": 5.8,
-        "snowfall": 0.0,
-        "weather_code": 0
+        "temperature_2m": 34.0,
+        "relative_humidity_2m": 94,
+        "apparent_temperature": 25.0,
+        "wind_speed_10m": 12.5,
+        "snowfall": 0.276,
+        "weather_code": 75
       },
-      "recent_snowfall_24h_in": 0.0,
+      "recent_snowfall_24h_in": 0.4,
       "daily": [
         {
-          "date": "2026-12-06",
-          "high_f": 31.2,
-          "low_f": 23.0,
-          "snowfall_in": 0.0,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-07",
-          "high_f": 32.2,
-          "low_f": 21.3,
-          "snowfall_in": 0.0,
-          "weather_code": 3
-        },
-        {
           "date": "2026-12-08",
-          "high_f": 38.2,
-          "low_f": 27.2,
-          "snowfall_in": 0.3,
-          "weather_code": 73
+          "high_f": 35.1,
+          "low_f": 27.5,
+          "snowfall_in": 1.2,
+          "weather_code": 75
         },
         {
           "date": "2026-12-09",
-          "high_f": 35.3,
-          "low_f": 27.2,
-          "snowfall_in": 0.0,
-          "weather_code": 55
+          "high_f": 38.9,
+          "low_f": 23.6,
+          "snowfall_in": 0.8,
+          "weather_code": 75
         },
         {
           "date": "2026-12-10",
-          "high_f": 42.2,
-          "low_f": 33.6,
+          "high_f": 38.8,
+          "low_f": 30.1,
           "snowfall_in": 0.0,
-          "weather_code": 63
+          "weather_code": 71
         },
         {
           "date": "2026-12-11",
-          "high_f": 35.0,
-          "low_f": 22.3,
-          "snowfall_in": 0.0,
-          "weather_code": 53
+          "high_f": 31.9,
+          "low_f": 12.5,
+          "snowfall_in": 0.1,
+          "weather_code": 80
         },
         {
           "date": "2026-12-12",
-          "high_f": 26.7,
-          "low_f": 19.5,
+          "high_f": 25.1,
+          "low_f": 11.8,
           "snowfall_in": 0.0,
-          "weather_code": 3
+          "weather_code": 71
+        },
+        {
+          "date": "2026-12-13",
+          "high_f": 26.3,
+          "low_f": 16.3,
+          "snowfall_in": 0.6,
+          "weather_code": 85
+        },
+        {
+          "date": "2026-12-14",
+          "high_f": 24.6,
+          "low_f": 15.4,
+          "snowfall_in": 0.1,
+          "weather_code": 71
         }
       ],
       "base_depth_in": null,
@@ -1067,66 +1067,66 @@
       "lifts_total": null
     },
     "mammoth": {
-      "updated_at": "2026-12-06T18:47:29.736335+00:00",
+      "updated_at": "2026-12-08T21:59:15.762373+00:00",
       "source": "Open-Meteo modeled weather",
       "current": {
-        "time": "2026-12-06T10:45",
+        "time": "2026-12-08T13:45",
         "interval": 900,
-        "temperature_2m": 22.8,
-        "relative_humidity_2m": 86,
-        "apparent_temperature": 16.6,
-        "wind_speed_10m": 1.9,
+        "temperature_2m": 36.0,
+        "relative_humidity_2m": 38,
+        "apparent_temperature": 29.5,
+        "wind_speed_10m": 1.4,
         "snowfall": 0.0,
-        "weather_code": 2
+        "weather_code": 0
       },
       "recent_snowfall_24h_in": 0.0,
       "daily": [
         {
-          "date": "2026-12-06",
-          "high_f": 25.5,
-          "low_f": 12.1,
-          "snowfall_in": 0.0,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-07",
-          "high_f": 28.2,
-          "low_f": 17.6,
-          "snowfall_in": 0.0,
-          "weather_code": 3
-        },
-        {
           "date": "2026-12-08",
-          "high_f": 38.8,
-          "low_f": 14.2,
+          "high_f": 36.7,
+          "low_f": 18.7,
           "snowfall_in": 0.0,
-          "weather_code": 3
+          "weather_code": 0
         },
         {
           "date": "2026-12-09",
-          "high_f": 42.3,
-          "low_f": 15.4,
+          "high_f": 38.1,
+          "low_f": 28.6,
           "snowfall_in": 0.0,
-          "weather_code": 3
+          "weather_code": 0
         },
         {
           "date": "2026-12-10",
-          "high_f": 42.5,
-          "low_f": 21.3,
+          "high_f": 43.2,
+          "low_f": 23.1,
+          "snowfall_in": 0.0,
+          "weather_code": 1
+        },
+        {
+          "date": "2026-12-11",
+          "high_f": 35.9,
+          "low_f": 19.1,
           "snowfall_in": 0.0,
           "weather_code": 3
         },
         {
-          "date": "2026-12-11",
-          "high_f": 36.9,
-          "low_f": 18.1,
+          "date": "2026-12-12",
+          "high_f": 36.4,
+          "low_f": 15.5,
           "snowfall_in": 0.0,
-          "weather_code": 2
+          "weather_code": 3
         },
         {
-          "date": "2026-12-12",
-          "high_f": 34.6,
-          "low_f": 13.4,
+          "date": "2026-12-13",
+          "high_f": 41.0,
+          "low_f": 17.0,
+          "snowfall_in": 0.0,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-14",
+          "high_f": 45.4,
+          "low_f": 18.8,
           "snowfall_in": 0.0,
           "weather_code": 3
         }
@@ -1138,66 +1138,66 @@
       "lifts_total": null
     },
     "heavenly": {
-      "updated_at": "2026-12-06T18:47:30.393456+00:00",
+      "updated_at": "2026-12-08T21:59:16.495735+00:00",
       "source": "Open-Meteo modeled weather",
       "current": {
-        "time": "2026-12-06T10:45",
+        "time": "2026-12-08T13:45",
         "interval": 900,
-        "temperature_2m": 32.7,
-        "relative_humidity_2m": 57,
-        "apparent_temperature": 24.1,
-        "wind_speed_10m": 7.4,
+        "temperature_2m": 45.2,
+        "relative_humidity_2m": 44,
+        "apparent_temperature": 39.9,
+        "wind_speed_10m": 1.1,
         "snowfall": 0.0,
-        "weather_code": 1
+        "weather_code": 0
       },
       "recent_snowfall_24h_in": 0.0,
       "daily": [
         {
-          "date": "2026-12-06",
-          "high_f": 34.3,
-          "low_f": 22.4,
-          "snowfall_in": 0.0,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-07",
-          "high_f": 34.9,
-          "low_f": 21.2,
-          "snowfall_in": 0.0,
-          "weather_code": 3
-        },
-        {
           "date": "2026-12-08",
-          "high_f": 42.2,
-          "low_f": 27.1,
+          "high_f": 45.2,
+          "low_f": 27.0,
           "snowfall_in": 0.0,
-          "weather_code": 3
+          "weather_code": 0
         },
         {
           "date": "2026-12-09",
-          "high_f": 46.5,
-          "low_f": 28.5,
+          "high_f": 45.9,
+          "low_f": 35.6,
           "snowfall_in": 0.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-10",
-          "high_f": 51.3,
-          "low_f": 31.2,
+          "high_f": 52.3,
+          "low_f": 33.1,
           "snowfall_in": 0.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-11",
-          "high_f": 41.7,
+          "high_f": 39.7,
           "low_f": 26.3,
           "snowfall_in": 0.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-12",
-          "high_f": 33.1,
-          "low_f": 20.9,
+          "high_f": 31.0,
+          "low_f": 24.3,
+          "snowfall_in": 0.0,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-13",
+          "high_f": 43.6,
+          "low_f": 26.2,
+          "snowfall_in": 0.0,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-14",
+          "high_f": 40.7,
+          "low_f": 25.7,
           "snowfall_in": 0.0,
           "weather_code": 3
         }
@@ -1209,67 +1209,67 @@
       "lifts_total": null
     },
     "mt-bachelor": {
-      "updated_at": "2026-12-06T18:47:30.736756+00:00",
+      "updated_at": "2026-12-08T21:59:16.862731+00:00",
       "source": "Open-Meteo modeled weather",
       "current": {
-        "time": "2026-12-06T10:45",
+        "time": "2026-12-08T13:45",
         "interval": 900,
-        "temperature_2m": 35.7,
-        "relative_humidity_2m": 45,
-        "apparent_temperature": 28.7,
-        "wind_speed_10m": 3.0,
+        "temperature_2m": 32.9,
+        "relative_humidity_2m": 98,
+        "apparent_temperature": 20.5,
+        "wind_speed_10m": 20.3,
         "snowfall": 0.0,
-        "weather_code": 3
+        "weather_code": 45
       },
-      "recent_snowfall_24h_in": 0.0,
+      "recent_snowfall_24h_in": 0.2,
       "daily": [
         {
-          "date": "2026-12-06",
-          "high_f": 37.6,
-          "low_f": 23.8,
-          "snowfall_in": 0.0,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-07",
-          "high_f": 39.0,
-          "low_f": 25.4,
-          "snowfall_in": 0.0,
-          "weather_code": 3
-        },
-        {
           "date": "2026-12-08",
-          "high_f": 35.3,
-          "low_f": 28.1,
+          "high_f": 33.6,
+          "low_f": 26.1,
           "snowfall_in": 0.2,
-          "weather_code": 73
+          "weather_code": 75
         },
         {
           "date": "2026-12-09",
-          "high_f": 35.5,
-          "low_f": 31.6,
+          "high_f": 36.4,
+          "low_f": 31.0,
           "snowfall_in": 0.0,
-          "weather_code": 55
+          "weather_code": 56
         },
         {
           "date": "2026-12-10",
-          "high_f": 38.1,
-          "low_f": 20.8,
-          "snowfall_in": 0.8,
-          "weather_code": 85
+          "high_f": 38.2,
+          "low_f": 20.3,
+          "snowfall_in": 1.1,
+          "weather_code": 86
         },
         {
           "date": "2026-12-11",
-          "high_f": 22.3,
-          "low_f": 18.9,
-          "snowfall_in": 2.0,
+          "high_f": 22.4,
+          "low_f": 14.3,
+          "snowfall_in": 1.9,
           "weather_code": 86
         },
         {
           "date": "2026-12-12",
-          "high_f": 23.6,
-          "low_f": 6.1,
+          "high_f": 24.2,
+          "low_f": 9.3,
+          "snowfall_in": 0.1,
+          "weather_code": 71
+        },
+        {
+          "date": "2026-12-13",
+          "high_f": 24.4,
+          "low_f": 11.5,
           "snowfall_in": 0.4,
+          "weather_code": 73
+        },
+        {
+          "date": "2026-12-14",
+          "high_f": 32.0,
+          "low_f": 12.3,
+          "snowfall_in": 0.1,
           "weather_code": 85
         }
       ],
@@ -1280,68 +1280,68 @@
       "lifts_total": null
     },
     "timberline": {
-      "updated_at": "2026-12-06T18:47:31.064455+00:00",
+      "updated_at": "2026-12-08T21:59:17.228121+00:00",
       "source": "Open-Meteo modeled weather",
       "current": {
-        "time": "2026-12-06T10:45",
+        "time": "2026-12-08T13:45",
         "interval": 900,
-        "temperature_2m": 34.1,
-        "relative_humidity_2m": 22,
-        "apparent_temperature": 24.9,
-        "wind_speed_10m": 5.9,
+        "temperature_2m": 33.7,
+        "relative_humidity_2m": 97,
+        "apparent_temperature": 17.7,
+        "wind_speed_10m": 29.2,
         "snowfall": 0.0,
-        "weather_code": 3
+        "weather_code": 63
       },
-      "recent_snowfall_24h_in": 0.0,
+      "recent_snowfall_24h_in": 1.6,
       "daily": [
-        {
-          "date": "2026-12-06",
-          "high_f": 36.7,
-          "low_f": 23.7,
-          "snowfall_in": 0.0,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-07",
-          "high_f": 37.3,
-          "low_f": 27.0,
-          "snowfall_in": 0.0,
-          "weather_code": 3
-        },
         {
           "date": "2026-12-08",
           "high_f": 34.4,
-          "low_f": 27.4,
-          "snowfall_in": 0.0,
-          "weather_code": 80
+          "low_f": 29.1,
+          "snowfall_in": 1.7,
+          "weather_code": 75
         },
         {
           "date": "2026-12-09",
-          "high_f": 36.8,
-          "low_f": 31.2,
+          "high_f": 35.2,
+          "low_f": 30.8,
           "snowfall_in": 0.0,
-          "weather_code": 80
+          "weather_code": 73
         },
         {
           "date": "2026-12-10",
-          "high_f": 36.1,
-          "low_f": 21.4,
-          "snowfall_in": 2.7,
+          "high_f": 37.4,
+          "low_f": 20.9,
+          "snowfall_in": 3.0,
           "weather_code": 86
         },
         {
           "date": "2026-12-11",
-          "high_f": 21.5,
-          "low_f": 19.1,
-          "snowfall_in": 5.2,
+          "high_f": 21.6,
+          "low_f": 18.7,
+          "snowfall_in": 5.4,
           "weather_code": 86
         },
         {
           "date": "2026-12-12",
-          "high_f": 21.6,
-          "low_f": 15.5,
-          "snowfall_in": 1.7,
+          "high_f": 21.5,
+          "low_f": 13.6,
+          "snowfall_in": 1.3,
           "weather_code": 86
+        },
+        {
+          "date": "2026-12-13",
+          "high_f": 23.9,
+          "low_f": 17.1,
+          "snowfall_in": 1.5,
+          "weather_code": 85
+        },
+        {
+          "date": "2026-12-14",
+          "high_f": 26.5,
+          "low_f": 11.9,
+          "snowfall_in": 0.1,
+          "weather_code": 73
         }
       ],
       "base_depth_in": null,
@@ -1351,68 +1351,68 @@
       "lifts_total": null
     },
     "crystal-mountain": {
-      "updated_at": "2026-12-06T18:47:31.390755+00:00",
+      "updated_at": "2026-12-08T21:59:17.592853+00:00",
       "source": "Open-Meteo modeled weather",
       "current": {
-        "time": "2026-12-06T10:45",
+        "time": "2026-12-08T13:45",
         "interval": 900,
-        "temperature_2m": 30.2,
-        "relative_humidity_2m": 72,
-        "apparent_temperature": 24.5,
-        "wind_speed_10m": 1.3,
+        "temperature_2m": 40.1,
+        "relative_humidity_2m": 77,
+        "apparent_temperature": 29.5,
+        "wind_speed_10m": 16.6,
         "snowfall": 0.0,
-        "weather_code": 2
+        "weather_code": 3
       },
-      "recent_snowfall_24h_in": 0.0,
+      "recent_snowfall_24h_in": 0.4,
       "daily": [
         {
-          "date": "2026-12-06",
-          "high_f": 38.5,
-          "low_f": 19.4,
-          "snowfall_in": 0.0,
-          "weather_code": 45
-        },
-        {
-          "date": "2026-12-07",
-          "high_f": 38.1,
-          "low_f": 23.8,
-          "snowfall_in": 0.0,
-          "weather_code": 3
-        },
-        {
           "date": "2026-12-08",
-          "high_f": 36.2,
-          "low_f": 30.1,
-          "snowfall_in": 0.0,
-          "weather_code": 81
+          "high_f": 40.4,
+          "low_f": 27.7,
+          "snowfall_in": 0.3,
+          "weather_code": 75
         },
         {
           "date": "2026-12-09",
-          "high_f": 38.4,
-          "low_f": 33.7,
+          "high_f": 42.7,
+          "low_f": 28.2,
           "snowfall_in": 0.0,
-          "weather_code": 63
+          "weather_code": 61
         },
         {
           "date": "2026-12-10",
-          "high_f": 37.4,
-          "low_f": 16.1,
-          "snowfall_in": 1.0,
+          "high_f": 37.0,
+          "low_f": 26.5,
+          "snowfall_in": 1.2,
           "weather_code": 86
         },
         {
           "date": "2026-12-11",
-          "high_f": 28.0,
-          "low_f": 20.8,
-          "snowfall_in": 2.3,
+          "high_f": 28.2,
+          "low_f": 13.6,
+          "snowfall_in": 1.4,
           "weather_code": 86
         },
         {
           "date": "2026-12-12",
-          "high_f": 27.4,
-          "low_f": 8.2,
-          "snowfall_in": 0.2,
+          "high_f": 27.0,
+          "low_f": 9.0,
+          "snowfall_in": 0.1,
           "weather_code": 73
+        },
+        {
+          "date": "2026-12-13",
+          "high_f": 28.8,
+          "low_f": 13.2,
+          "snowfall_in": 1.2,
+          "weather_code": 86
+        },
+        {
+          "date": "2026-12-14",
+          "high_f": 34.9,
+          "low_f": 16.4,
+          "snowfall_in": 0.0,
+          "weather_code": 71
         }
       ],
       "base_depth_in": null,
@@ -1422,68 +1422,68 @@
       "lifts_total": null
     },
     "stevens-pass": {
-      "updated_at": "2026-12-06T18:47:31.936479+00:00",
+      "updated_at": "2026-12-08T21:59:17.960145+00:00",
       "source": "Open-Meteo modeled weather",
       "current": {
-        "time": "2026-12-06T10:45",
+        "time": "2026-12-08T13:45",
         "interval": 900,
-        "temperature_2m": 27.9,
-        "relative_humidity_2m": 87,
-        "apparent_temperature": 22.0,
-        "wind_speed_10m": 2.5,
+        "temperature_2m": 37.3,
+        "relative_humidity_2m": 95,
+        "apparent_temperature": 22.9,
+        "wind_speed_10m": 26.6,
         "snowfall": 0.0,
         "weather_code": 3
       },
-      "recent_snowfall_24h_in": 0.0,
+      "recent_snowfall_24h_in": 1.2,
       "daily": [
         {
-          "date": "2026-12-06",
-          "high_f": 32.5,
-          "low_f": 19.9,
-          "snowfall_in": 0.0,
-          "weather_code": 56
-        },
-        {
-          "date": "2026-12-07",
-          "high_f": 34.8,
-          "low_f": 31.5,
-          "snowfall_in": 0.1,
-          "weather_code": 73
-        },
-        {
           "date": "2026-12-08",
-          "high_f": 38.4,
-          "low_f": 30.5,
-          "snowfall_in": 1.2,
-          "weather_code": 81
+          "high_f": 38.7,
+          "low_f": 28.3,
+          "snowfall_in": 1.3,
+          "weather_code": 75
         },
         {
           "date": "2026-12-09",
-          "high_f": 41.0,
-          "low_f": 30.5,
-          "snowfall_in": 1.6,
-          "weather_code": 81
+          "high_f": 41.5,
+          "low_f": 29.8,
+          "snowfall_in": 1.0,
+          "weather_code": 75
         },
         {
           "date": "2026-12-10",
-          "high_f": 39.2,
-          "low_f": 26.2,
-          "snowfall_in": 1.6,
-          "weather_code": 86
+          "high_f": 37.2,
+          "low_f": 27.1,
+          "snowfall_in": 0.4,
+          "weather_code": 85
         },
         {
           "date": "2026-12-11",
-          "high_f": 28.0,
-          "low_f": 19.1,
-          "snowfall_in": 1.7,
+          "high_f": 27.9,
+          "low_f": 17.2,
+          "snowfall_in": 1.6,
           "weather_code": 86
         },
         {
           "date": "2026-12-12",
-          "high_f": 24.7,
-          "low_f": 9.6,
-          "snowfall_in": 0.5,
+          "high_f": 25.5,
+          "low_f": 13.7,
+          "snowfall_in": 0.3,
+          "weather_code": 73
+        },
+        {
+          "date": "2026-12-13",
+          "high_f": 27.7,
+          "low_f": 22.4,
+          "snowfall_in": 1.4,
           "weather_code": 86
+        },
+        {
+          "date": "2026-12-14",
+          "high_f": 31.9,
+          "low_f": 22.2,
+          "snowfall_in": 0.6,
+          "weather_code": 73
         }
       ],
       "base_depth_in": null,
@@ -1493,68 +1493,68 @@
       "lifts_total": null
     },
     "mt-baker": {
-      "updated_at": "2026-12-06T18:47:32.265503+00:00",
+      "updated_at": "2026-12-08T21:59:18.324532+00:00",
       "source": "Open-Meteo modeled weather",
       "current": {
-        "time": "2026-12-06T10:45",
+        "time": "2026-12-08T13:45",
         "interval": 900,
-        "temperature_2m": 33.4,
-        "relative_humidity_2m": 70,
-        "apparent_temperature": 26.1,
-        "wind_speed_10m": 5.9,
+        "temperature_2m": 37.4,
+        "relative_humidity_2m": 97,
+        "apparent_temperature": 28.1,
+        "wind_speed_10m": 14.8,
         "snowfall": 0.0,
         "weather_code": 3
       },
-      "recent_snowfall_24h_in": 0.0,
+      "recent_snowfall_24h_in": 0.1,
       "daily": [
         {
-          "date": "2026-12-06",
-          "high_f": 36.1,
-          "low_f": 30.8,
-          "snowfall_in": 0.0,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-07",
-          "high_f": 36.5,
-          "low_f": 30.4,
-          "snowfall_in": 0.4,
-          "weather_code": 75
-        },
-        {
           "date": "2026-12-08",
-          "high_f": 37.6,
-          "low_f": 31.6,
-          "snowfall_in": 0.3,
-          "weather_code": 85
+          "high_f": 38.9,
+          "low_f": 32.4,
+          "snowfall_in": 0.1,
+          "weather_code": 73
         },
         {
           "date": "2026-12-09",
-          "high_f": 44.7,
-          "low_f": 31.3,
-          "snowfall_in": 0.9,
-          "weather_code": 81
+          "high_f": 40.2,
+          "low_f": 32.3,
+          "snowfall_in": 0.2,
+          "weather_code": 73
         },
         {
           "date": "2026-12-10",
-          "high_f": 44.4,
-          "low_f": 24.9,
-          "snowfall_in": 1.0,
+          "high_f": 38.1,
+          "low_f": 28.3,
+          "snowfall_in": 1.1,
           "weather_code": 86
         },
         {
           "date": "2026-12-11",
-          "high_f": 29.6,
-          "low_f": 14.2,
-          "snowfall_in": 0.8,
+          "high_f": 29.0,
+          "low_f": 11.6,
+          "snowfall_in": 0.9,
           "weather_code": 86
         },
         {
           "date": "2026-12-12",
-          "high_f": 28.5,
-          "low_f": 8.5,
-          "snowfall_in": 0.0,
-          "weather_code": 45
+          "high_f": 26.5,
+          "low_f": 6.3,
+          "snowfall_in": 0.2,
+          "weather_code": 73
+        },
+        {
+          "date": "2026-12-13",
+          "high_f": 30.5,
+          "low_f": 16.7,
+          "snowfall_in": 0.9,
+          "weather_code": 75
+        },
+        {
+          "date": "2026-12-14",
+          "high_f": 34.2,
+          "low_f": 20.0,
+          "snowfall_in": 0.5,
+          "weather_code": 73
         }
       ],
       "base_depth_in": null,
@@ -1564,68 +1564,68 @@
       "lifts_total": null
     },
     "stowe": {
-      "updated_at": "2026-12-06T18:47:32.592794+00:00",
+      "updated_at": "2026-12-08T21:59:18.690194+00:00",
       "source": "Open-Meteo modeled weather",
       "current": {
-        "time": "2026-12-06T13:45",
+        "time": "2026-12-08T16:45",
         "interval": 900,
-        "temperature_2m": 35.9,
-        "relative_humidity_2m": 66,
-        "apparent_temperature": 27.7,
-        "wind_speed_10m": 8.4,
+        "temperature_2m": 33.1,
+        "relative_humidity_2m": 72,
+        "apparent_temperature": 27.4,
+        "wind_speed_10m": 2.3,
         "snowfall": 0.0,
-        "weather_code": 0
+        "weather_code": 3
       },
       "recent_snowfall_24h_in": 0.0,
       "daily": [
         {
-          "date": "2026-12-06",
-          "high_f": 36.0,
-          "low_f": 21.2,
-          "snowfall_in": 0.0,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-07",
-          "high_f": 51.2,
-          "low_f": 27.4,
-          "snowfall_in": 0.0,
-          "weather_code": 61
-        },
-        {
           "date": "2026-12-08",
-          "high_f": 34.6,
-          "low_f": 23.4,
+          "high_f": 35.8,
+          "low_f": 29.5,
+          "snowfall_in": 0.0,
+          "weather_code": 71
+        },
+        {
+          "date": "2026-12-09",
+          "high_f": 34.0,
+          "low_f": 30.9,
           "snowfall_in": 0.2,
           "weather_code": 73
         },
         {
-          "date": "2026-12-09",
-          "high_f": 31.9,
-          "low_f": 23.2,
-          "snowfall_in": 0.9,
-          "weather_code": 85
-        },
-        {
           "date": "2026-12-10",
-          "high_f": 37.9,
-          "low_f": 22.7,
+          "high_f": 37.6,
+          "low_f": 28.6,
           "snowfall_in": 0.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-11",
-          "high_f": 35.8,
-          "low_f": 28.1,
-          "snowfall_in": 0.1,
-          "weather_code": 73
+          "high_f": 34.0,
+          "low_f": 29.1,
+          "snowfall_in": 0.0,
+          "weather_code": 71
         },
         {
           "date": "2026-12-12",
-          "high_f": 31.4,
-          "low_f": 23.5,
-          "snowfall_in": 0.5,
+          "high_f": 31.5,
+          "low_f": 20.2,
+          "snowfall_in": 1.2,
           "weather_code": 85
+        },
+        {
+          "date": "2026-12-13",
+          "high_f": 39.2,
+          "low_f": 19.9,
+          "snowfall_in": 0.0,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-14",
+          "high_f": 47.9,
+          "low_f": 30.2,
+          "snowfall_in": 0.0,
+          "weather_code": 61
         }
       ],
       "base_depth_in": null,
@@ -1635,68 +1635,68 @@
       "lifts_total": null
     },
     "killington": {
-      "updated_at": "2026-12-06T18:47:32.921313+00:00",
+      "updated_at": "2026-12-08T21:59:19.056551+00:00",
       "source": "Open-Meteo modeled weather",
       "current": {
-        "time": "2026-12-06T13:45",
+        "time": "2026-12-08T16:45",
         "interval": 900,
-        "temperature_2m": 35.6,
-        "relative_humidity_2m": 76,
-        "apparent_temperature": 25.9,
-        "wind_speed_10m": 12.9,
+        "temperature_2m": 34.7,
+        "relative_humidity_2m": 75,
+        "apparent_temperature": 27.5,
+        "wind_speed_10m": 6.5,
         "snowfall": 0.0,
         "weather_code": 0
       },
       "recent_snowfall_24h_in": 0.0,
       "daily": [
         {
-          "date": "2026-12-06",
-          "high_f": 35.6,
-          "low_f": 25.8,
-          "snowfall_in": 0.0,
-          "weather_code": 45
-        },
-        {
-          "date": "2026-12-07",
-          "high_f": 56.9,
-          "low_f": 29.8,
-          "snowfall_in": 0.0,
-          "weather_code": 66
-        },
-        {
           "date": "2026-12-08",
-          "high_f": 37.5,
-          "low_f": 26.1,
+          "high_f": 38.6,
+          "low_f": 32.4,
           "snowfall_in": 0.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-09",
-          "high_f": 38.3,
-          "low_f": 29.8,
+          "high_f": 38.9,
+          "low_f": 32.4,
           "snowfall_in": 0.0,
-          "weather_code": 51
+          "weather_code": 3
         },
         {
           "date": "2026-12-10",
-          "high_f": 40.3,
-          "low_f": 29.8,
+          "high_f": 39.1,
+          "low_f": 28.5,
           "snowfall_in": 0.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-11",
-          "high_f": 38.8,
-          "low_f": 30.0,
+          "high_f": 36.8,
+          "low_f": 30.1,
+          "snowfall_in": 0.0,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-12",
+          "high_f": 34.6,
+          "low_f": 28.4,
           "snowfall_in": 0.0,
           "weather_code": 71
         },
         {
-          "date": "2026-12-12",
-          "high_f": 37.2,
-          "low_f": 29.9,
+          "date": "2026-12-13",
+          "high_f": 43.5,
+          "low_f": 29.1,
           "snowfall_in": 0.0,
-          "weather_code": 51
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-14",
+          "high_f": 50.8,
+          "low_f": 35.1,
+          "snowfall_in": 0.0,
+          "weather_code": 63
         }
       ],
       "base_depth_in": null,
@@ -1706,68 +1706,68 @@
       "lifts_total": null
     },
     "sugarbush": {
-      "updated_at": "2026-12-06T18:47:33.247212+00:00",
+      "updated_at": "2026-12-08T21:59:03.228327+00:00",
       "source": "Open-Meteo modeled weather",
       "current": {
-        "time": "2026-12-06T13:45",
+        "time": "2026-12-08T16:45",
         "interval": 900,
-        "temperature_2m": 34.1,
+        "temperature_2m": 33.6,
         "relative_humidity_2m": 74,
-        "apparent_temperature": 25.4,
-        "wind_speed_10m": 9.6,
+        "apparent_temperature": 26.1,
+        "wind_speed_10m": 6.8,
         "snowfall": 0.0,
-        "weather_code": 3
+        "weather_code": 0
       },
       "recent_snowfall_24h_in": 0.0,
       "daily": [
         {
-          "date": "2026-12-06",
-          "high_f": 34.2,
-          "low_f": 23.1,
-          "snowfall_in": 0.0,
-          "weather_code": 45
-        },
-        {
-          "date": "2026-12-07",
-          "high_f": 55.1,
-          "low_f": 27.7,
-          "snowfall_in": 0.1,
-          "weather_code": 71
-        },
-        {
           "date": "2026-12-08",
-          "high_f": 33.9,
-          "low_f": 24.5,
+          "high_f": 36.2,
+          "low_f": 30.4,
           "snowfall_in": 0.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-09",
-          "high_f": 33.5,
-          "low_f": 26.7,
-          "snowfall_in": 0.3,
-          "weather_code": 85
+          "high_f": 36.3,
+          "low_f": 31.9,
+          "snowfall_in": 0.2,
+          "weather_code": 73
         },
         {
           "date": "2026-12-10",
-          "high_f": 39.4,
-          "low_f": 26.2,
+          "high_f": 37.6,
+          "low_f": 29.4,
           "snowfall_in": 0.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-11",
-          "high_f": 36.7,
-          "low_f": 28.1,
-          "snowfall_in": 0.2,
+          "high_f": 34.0,
+          "low_f": 29.7,
+          "snowfall_in": 0.0,
           "weather_code": 73
         },
         {
           "date": "2026-12-12",
-          "high_f": 33.6,
-          "low_f": 26.5,
-          "snowfall_in": 0.2,
+          "high_f": 31.3,
+          "low_f": 24.8,
+          "snowfall_in": 0.4,
           "weather_code": 73
+        },
+        {
+          "date": "2026-12-13",
+          "high_f": 42.2,
+          "low_f": 25.1,
+          "snowfall_in": 0.0,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-14",
+          "high_f": 48.1,
+          "low_f": 32.6,
+          "snowfall_in": 0.0,
+          "weather_code": 63
         }
       ],
       "base_depth_in": null,
@@ -1777,68 +1777,68 @@
       "lifts_total": null
     },
     "jay-peak": {
-      "updated_at": "2026-12-06T18:47:33.574320+00:00",
+      "updated_at": "2026-12-08T21:59:03.594890+00:00",
       "source": "Open-Meteo modeled weather",
       "current": {
-        "time": "2026-12-06T13:45",
+        "time": "2026-12-08T16:45",
         "interval": 900,
-        "temperature_2m": 33.8,
-        "relative_humidity_2m": 65,
-        "apparent_temperature": 23.7,
-        "wind_speed_10m": 12.0,
+        "temperature_2m": 30.4,
+        "relative_humidity_2m": 77,
+        "apparent_temperature": 18.8,
+        "wind_speed_10m": 15.9,
         "snowfall": 0.0,
         "weather_code": 0
       },
       "recent_snowfall_24h_in": 0.0,
       "daily": [
         {
-          "date": "2026-12-06",
-          "high_f": 34.1,
-          "low_f": 19.0,
-          "snowfall_in": 0.0,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-07",
-          "high_f": 49.3,
-          "low_f": 22.3,
-          "snowfall_in": 0.4,
-          "weather_code": 75
-        },
-        {
           "date": "2026-12-08",
-          "high_f": 29.9,
-          "low_f": 19.1,
-          "snowfall_in": 0.1,
-          "weather_code": 73
+          "high_f": 30.8,
+          "low_f": 21.7,
+          "snowfall_in": 0.0,
+          "weather_code": 71
         },
         {
           "date": "2026-12-09",
-          "high_f": 29.6,
-          "low_f": 23.4,
-          "snowfall_in": 0.7,
-          "weather_code": 85
+          "high_f": 30.9,
+          "low_f": 25.3,
+          "snowfall_in": 0.3,
+          "weather_code": 73
         },
         {
           "date": "2026-12-10",
-          "high_f": 36.2,
-          "low_f": 22.3,
+          "high_f": 35.0,
+          "low_f": 26.3,
           "snowfall_in": 0.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-11",
-          "high_f": 33.8,
-          "low_f": 24.6,
-          "snowfall_in": 0.1,
-          "weather_code": 73
+          "high_f": 31.2,
+          "low_f": 25.7,
+          "snowfall_in": 0.0,
+          "weather_code": 3
         },
         {
           "date": "2026-12-12",
           "high_f": 28.5,
-          "low_f": 21.8,
-          "snowfall_in": 0.4,
+          "low_f": 19.9,
+          "snowfall_in": 0.8,
           "weather_code": 73
+        },
+        {
+          "date": "2026-12-13",
+          "high_f": 36.8,
+          "low_f": 19.5,
+          "snowfall_in": 0.0,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-14",
+          "high_f": 48.5,
+          "low_f": 29.6,
+          "snowfall_in": 0.0,
+          "weather_code": 53
         }
       ],
       "base_depth_in": null,
@@ -1848,68 +1848,68 @@
       "lifts_total": null
     },
     "loon": {
-      "updated_at": "2026-12-06T18:47:33.902245+00:00",
+      "updated_at": "2026-12-08T21:59:03.962359+00:00",
       "source": "Open-Meteo modeled weather",
       "current": {
-        "time": "2026-12-06T13:45",
+        "time": "2026-12-08T16:45",
         "interval": 900,
-        "temperature_2m": 38.8,
-        "relative_humidity_2m": 59,
-        "apparent_temperature": 32.7,
-        "wind_speed_10m": 3.4,
+        "temperature_2m": 35.2,
+        "relative_humidity_2m": 68,
+        "apparent_temperature": 27.2,
+        "wind_speed_10m": 7.8,
         "snowfall": 0.0,
-        "weather_code": 0
+        "weather_code": 3
       },
       "recent_snowfall_24h_in": 0.0,
       "daily": [
         {
-          "date": "2026-12-06",
-          "high_f": 38.9,
-          "low_f": 26.5,
-          "snowfall_in": 0.0,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-07",
-          "high_f": 56.2,
-          "low_f": 30.6,
-          "snowfall_in": 0.0,
-          "weather_code": 73
-        },
-        {
           "date": "2026-12-08",
-          "high_f": 34.7,
-          "low_f": 27.0,
+          "high_f": 37.8,
+          "low_f": 31.0,
           "snowfall_in": 0.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-09",
-          "high_f": 37.8,
-          "low_f": 28.1,
+          "high_f": 38.0,
+          "low_f": 33.6,
           "snowfall_in": 0.0,
-          "weather_code": 71
+          "weather_code": 51
         },
         {
           "date": "2026-12-10",
-          "high_f": 39.4,
-          "low_f": 27.5,
+          "high_f": 39.1,
+          "low_f": 30.6,
           "snowfall_in": 0.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-11",
-          "high_f": 39.2,
-          "low_f": 29.6,
+          "high_f": 38.3,
+          "low_f": 31.9,
+          "snowfall_in": 0.0,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-12",
+          "high_f": 34.4,
+          "low_f": 29.3,
           "snowfall_in": 0.0,
           "weather_code": 51
         },
         {
-          "date": "2026-12-12",
-          "high_f": 35.6,
-          "low_f": 28.9,
+          "date": "2026-12-13",
+          "high_f": 42.0,
+          "low_f": 29.3,
           "snowfall_in": 0.0,
-          "weather_code": 3
+          "weather_code": 2
+        },
+        {
+          "date": "2026-12-14",
+          "high_f": 46.5,
+          "low_f": 36.0,
+          "snowfall_in": 0.0,
+          "weather_code": 63
         }
       ],
       "base_depth_in": null,
@@ -1919,68 +1919,68 @@
       "lifts_total": null
     },
     "cannon": {
-      "updated_at": "2026-12-06T18:47:34.230431+00:00",
+      "updated_at": "2026-12-08T21:59:04.327199+00:00",
       "source": "Open-Meteo modeled weather",
       "current": {
-        "time": "2026-12-06T13:45",
+        "time": "2026-12-08T16:45",
         "interval": 900,
-        "temperature_2m": 37.3,
-        "relative_humidity_2m": 56,
-        "apparent_temperature": 30.4,
-        "wind_speed_10m": 4.4,
+        "temperature_2m": 31.6,
+        "relative_humidity_2m": 66,
+        "apparent_temperature": 24.1,
+        "wind_speed_10m": 5.5,
         "snowfall": 0.0,
-        "weather_code": 0
+        "weather_code": 3
       },
       "recent_snowfall_24h_in": 0.0,
       "daily": [
         {
-          "date": "2026-12-06",
-          "high_f": 37.5,
-          "low_f": 19.4,
-          "snowfall_in": 0.0,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-07",
-          "high_f": 51.8,
-          "low_f": 26.5,
-          "snowfall_in": 0.2,
-          "weather_code": 73
-        },
-        {
           "date": "2026-12-08",
-          "high_f": 30.9,
-          "low_f": 23.4,
+          "high_f": 33.9,
+          "low_f": 27.3,
           "snowfall_in": 0.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-09",
-          "high_f": 32.6,
-          "low_f": 23.8,
-          "snowfall_in": 0.3,
-          "weather_code": 85
-        },
-        {
-          "date": "2026-12-10",
-          "high_f": 36.4,
-          "low_f": 23.2,
-          "snowfall_in": 0.0,
-          "weather_code": 51
-        },
-        {
-          "date": "2026-12-11",
-          "high_f": 34.3,
-          "low_f": 25.8,
+          "high_f": 33.1,
+          "low_f": 29.2,
           "snowfall_in": 0.0,
           "weather_code": 71
         },
         {
+          "date": "2026-12-10",
+          "high_f": 37.0,
+          "low_f": 28.2,
+          "snowfall_in": 0.0,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-11",
+          "high_f": 33.8,
+          "low_f": 28.2,
+          "snowfall_in": 0.1,
+          "weather_code": 71
+        },
+        {
           "date": "2026-12-12",
-          "high_f": 30.5,
-          "low_f": 23.5,
-          "snowfall_in": 0.3,
+          "high_f": 29.5,
+          "low_f": 23.8,
+          "snowfall_in": 0.5,
           "weather_code": 85
+        },
+        {
+          "date": "2026-12-13",
+          "high_f": 39.5,
+          "low_f": 22.8,
+          "snowfall_in": 0.0,
+          "weather_code": 2
+        },
+        {
+          "date": "2026-12-14",
+          "high_f": 46.5,
+          "low_f": 32.5,
+          "snowfall_in": 0.0,
+          "weather_code": 63
         }
       ],
       "base_depth_in": null,
@@ -1990,68 +1990,68 @@
       "lifts_total": null
     },
     "sugarloaf": {
-      "updated_at": "2026-12-06T18:47:34.559620+00:00",
+      "updated_at": "2026-12-08T21:59:04.694275+00:00",
       "source": "Open-Meteo modeled weather",
       "current": {
-        "time": "2026-12-06T13:45",
+        "time": "2026-12-08T16:45",
         "interval": 900,
-        "temperature_2m": 35.3,
-        "relative_humidity_2m": 53,
-        "apparent_temperature": 27.3,
-        "wind_speed_10m": 6.2,
+        "temperature_2m": 31.0,
+        "relative_humidity_2m": 64,
+        "apparent_temperature": 18.2,
+        "wind_speed_10m": 17.9,
         "snowfall": 0.0,
         "weather_code": 0
       },
       "recent_snowfall_24h_in": 0.0,
       "daily": [
         {
-          "date": "2026-12-06",
-          "high_f": 35.9,
-          "low_f": 22.9,
-          "snowfall_in": 0.0,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-07",
-          "high_f": 53.4,
-          "low_f": 29.3,
-          "snowfall_in": 0.9,
-          "weather_code": 75
-        },
-        {
           "date": "2026-12-08",
-          "high_f": 29.5,
-          "low_f": 22.7,
+          "high_f": 32.3,
+          "low_f": 26.8,
           "snowfall_in": 0.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-09",
-          "high_f": 32.9,
-          "low_f": 27.0,
+          "high_f": 35.8,
+          "low_f": 29.2,
           "snowfall_in": 0.0,
-          "weather_code": 71
+          "weather_code": 56
         },
         {
           "date": "2026-12-10",
-          "high_f": 36.7,
-          "low_f": 26.7,
+          "high_f": 35.5,
+          "low_f": 28.1,
           "snowfall_in": 0.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-11",
-          "high_f": 34.2,
-          "low_f": 28.8,
+          "high_f": 35.4,
+          "low_f": 29.7,
           "snowfall_in": 0.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-12",
-          "high_f": 34.6,
-          "low_f": 27.3,
+          "high_f": 32.9,
+          "low_f": 30.1,
           "snowfall_in": 0.0,
           "weather_code": 3
+        },
+        {
+          "date": "2026-12-13",
+          "high_f": 38.7,
+          "low_f": 27.7,
+          "snowfall_in": 0.0,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-14",
+          "high_f": 48.5,
+          "low_f": 34.6,
+          "snowfall_in": 0.0,
+          "weather_code": 63
         }
       ],
       "base_depth_in": null,
@@ -2061,68 +2061,68 @@
       "lifts_total": null
     },
     "sunday-river": {
-      "updated_at": "2026-12-06T18:47:20.119677+00:00",
+      "updated_at": "2026-12-08T21:59:05.061529+00:00",
       "source": "Open-Meteo modeled weather",
       "current": {
-        "time": "2026-12-06T13:45",
+        "time": "2026-12-08T16:45",
         "interval": 900,
-        "temperature_2m": 32.3,
-        "relative_humidity_2m": 78,
-        "apparent_temperature": 25.6,
-        "wind_speed_10m": 4.9,
+        "temperature_2m": 32.6,
+        "relative_humidity_2m": 68,
+        "apparent_temperature": 24.2,
+        "wind_speed_10m": 8.1,
         "snowfall": 0.0,
         "weather_code": 0
       },
       "recent_snowfall_24h_in": 0.0,
       "daily": [
         {
-          "date": "2026-12-06",
-          "high_f": 32.9,
-          "low_f": 20.3,
-          "snowfall_in": 0.0,
-          "weather_code": 45
-        },
-        {
-          "date": "2026-12-07",
-          "high_f": 55.9,
-          "low_f": 31.1,
-          "snowfall_in": 0.2,
-          "weather_code": 73
-        },
-        {
           "date": "2026-12-08",
-          "high_f": 34.5,
-          "low_f": 26.0,
+          "high_f": 38.0,
+          "low_f": 30.1,
           "snowfall_in": 0.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-09",
-          "high_f": 38.3,
-          "low_f": 29.2,
+          "high_f": 39.8,
+          "low_f": 31.5,
           "snowfall_in": 0.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-10",
-          "high_f": 38.0,
-          "low_f": 29.3,
+          "high_f": 37.5,
+          "low_f": 27.9,
           "snowfall_in": 0.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-11",
-          "high_f": 38.8,
-          "low_f": 30.7,
+          "high_f": 39.1,
+          "low_f": 32.5,
           "snowfall_in": 0.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-12",
-          "high_f": 37.9,
-          "low_f": 29.5,
+          "high_f": 35.7,
+          "low_f": 30.1,
           "snowfall_in": 0.0,
           "weather_code": 3
+        },
+        {
+          "date": "2026-12-13",
+          "high_f": 40.3,
+          "low_f": 29.7,
+          "snowfall_in": 0.0,
+          "weather_code": 2
+        },
+        {
+          "date": "2026-12-14",
+          "high_f": 50.1,
+          "low_f": 33.8,
+          "snowfall_in": 0.0,
+          "weather_code": 63
         }
       ],
       "base_depth_in": null,
@@ -2132,68 +2132,68 @@
       "lifts_total": null
     },
     "holiday-valley": {
-      "updated_at": "2026-12-06T18:47:20.782153+00:00",
+      "updated_at": "2026-12-08T21:59:05.796952+00:00",
       "source": "Open-Meteo modeled weather",
       "current": {
-        "time": "2026-12-06T13:45",
+        "time": "2026-12-08T16:45",
         "interval": 900,
-        "temperature_2m": 47.3,
-        "relative_humidity_2m": 88,
-        "apparent_temperature": 38.7,
-        "wind_speed_10m": 16.6,
+        "temperature_2m": 37.0,
+        "relative_humidity_2m": 57,
+        "apparent_temperature": 29.0,
+        "wind_speed_10m": 7.1,
         "snowfall": 0.0,
-        "weather_code": 3
+        "weather_code": 0
       },
       "recent_snowfall_24h_in": 0.0,
       "daily": [
         {
-          "date": "2026-12-06",
-          "high_f": 51.2,
-          "low_f": 38.4,
-          "snowfall_in": 0.0,
-          "weather_code": 61
-        },
-        {
-          "date": "2026-12-07",
-          "high_f": 54.2,
-          "low_f": 32.1,
-          "snowfall_in": 0.0,
-          "weather_code": 65
-        },
-        {
           "date": "2026-12-08",
-          "high_f": 42.0,
-          "low_f": 30.0,
+          "high_f": 42.6,
+          "low_f": 32.4,
           "snowfall_in": 0.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-09",
-          "high_f": 41.3,
-          "low_f": 31.6,
+          "high_f": 41.1,
+          "low_f": 33.1,
           "snowfall_in": 0.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-10",
-          "high_f": 43.0,
-          "low_f": 30.9,
+          "high_f": 41.9,
+          "low_f": 33.0,
           "snowfall_in": 0.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-11",
-          "high_f": 38.0,
-          "low_f": 30.6,
+          "high_f": 38.2,
+          "low_f": 31.1,
+          "snowfall_in": 0.1,
+          "weather_code": 85
+        },
+        {
+          "date": "2026-12-12",
+          "high_f": 39.4,
+          "low_f": 30.7,
           "snowfall_in": 0.1,
           "weather_code": 73
         },
         {
-          "date": "2026-12-12",
-          "high_f": 42.2,
-          "low_f": 26.7,
+          "date": "2026-12-13",
+          "high_f": 48.9,
+          "low_f": 31.0,
           "snowfall_in": 0.0,
-          "weather_code": 51
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-14",
+          "high_f": 53.8,
+          "low_f": 38.7,
+          "snowfall_in": 0.0,
+          "weather_code": 61
         }
       ],
       "base_depth_in": null,
@@ -2203,68 +2203,68 @@
       "lifts_total": null
     },
     "seven-springs": {
-      "updated_at": "2026-12-06T18:47:21.110299+00:00",
+      "updated_at": "2026-12-08T21:59:06.163985+00:00",
       "source": "Open-Meteo modeled weather",
       "current": {
-        "time": "2026-12-06T13:45",
+        "time": "2026-12-08T16:45",
         "interval": 900,
-        "temperature_2m": 47.3,
-        "relative_humidity_2m": 96,
-        "apparent_temperature": 40.9,
-        "wind_speed_10m": 12.7,
+        "temperature_2m": 36.8,
+        "relative_humidity_2m": 54,
+        "apparent_temperature": 28.7,
+        "wind_speed_10m": 6.9,
         "snowfall": 0.0,
-        "weather_code": 3
+        "weather_code": 0
       },
       "recent_snowfall_24h_in": 0.0,
       "daily": [
         {
-          "date": "2026-12-06",
-          "high_f": 53.6,
-          "low_f": 46.3,
-          "snowfall_in": 0.0,
-          "weather_code": 63
-        },
-        {
-          "date": "2026-12-07",
-          "high_f": 54.8,
-          "low_f": 29.0,
-          "snowfall_in": 0.0,
-          "weather_code": 73
-        },
-        {
           "date": "2026-12-08",
-          "high_f": 43.3,
-          "low_f": 27.3,
+          "high_f": 43.5,
+          "low_f": 25.2,
           "snowfall_in": 0.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-09",
-          "high_f": 42.7,
-          "low_f": 28.0,
+          "high_f": 43.3,
+          "low_f": 31.7,
           "snowfall_in": 0.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-10",
-          "high_f": 38.8,
-          "low_f": 31.2,
+          "high_f": 40.4,
+          "low_f": 34.3,
           "snowfall_in": 0.0,
-          "weather_code": 45
+          "weather_code": 51
         },
         {
           "date": "2026-12-11",
-          "high_f": 32.4,
-          "low_f": 26.0,
-          "snowfall_in": 0.4,
-          "weather_code": 73
+          "high_f": 36.3,
+          "low_f": 27.3,
+          "snowfall_in": 0.3,
+          "weather_code": 85
         },
         {
           "date": "2026-12-12",
-          "high_f": 44.9,
-          "low_f": 22.7,
+          "high_f": 38.9,
+          "low_f": 26.9,
           "snowfall_in": 0.0,
-          "weather_code": 2
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-13",
+          "high_f": 52.0,
+          "low_f": 32.3,
+          "snowfall_in": 0.0,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-14",
+          "high_f": 50.5,
+          "low_f": 39.7,
+          "snowfall_in": 0.0,
+          "weather_code": 61
         }
       ],
       "base_depth_in": null,
@@ -2274,68 +2274,68 @@
       "lifts_total": null
     },
     "snowshoe": {
-      "updated_at": "2026-12-06T18:47:21.439216+00:00",
+      "updated_at": "2026-12-08T21:59:06.530500+00:00",
       "source": "Open-Meteo modeled weather",
       "current": {
-        "time": "2026-12-06T13:45",
+        "time": "2026-12-08T16:45",
         "interval": 900,
-        "temperature_2m": 45.0,
-        "relative_humidity_2m": 100,
-        "apparent_temperature": 38.5,
-        "wind_speed_10m": 12.3,
+        "temperature_2m": 37.6,
+        "relative_humidity_2m": 54,
+        "apparent_temperature": 30.5,
+        "wind_speed_10m": 4.7,
         "snowfall": 0.0,
-        "weather_code": 45
+        "weather_code": 0
       },
       "recent_snowfall_24h_in": 0.0,
       "daily": [
         {
-          "date": "2026-12-06",
-          "high_f": 48.3,
-          "low_f": 42.4,
-          "snowfall_in": 0.0,
-          "weather_code": 65
-        },
-        {
-          "date": "2026-12-07",
-          "high_f": 48.4,
-          "low_f": 22.5,
-          "snowfall_in": 0.0,
-          "weather_code": 73
-        },
-        {
           "date": "2026-12-08",
-          "high_f": 44.4,
-          "low_f": 22.5,
+          "high_f": 43.8,
+          "low_f": 26.4,
           "snowfall_in": 0.0,
-          "weather_code": 3
+          "weather_code": 45
         },
         {
           "date": "2026-12-09",
-          "high_f": 37.9,
-          "low_f": 25.4,
+          "high_f": 40.3,
+          "low_f": 31.3,
           "snowfall_in": 0.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-10",
-          "high_f": 31.0,
-          "low_f": 24.9,
+          "high_f": 34.8,
+          "low_f": 25.5,
           "snowfall_in": 0.0,
           "weather_code": 71
         },
         {
           "date": "2026-12-11",
-          "high_f": 26.3,
-          "low_f": 16.4,
-          "snowfall_in": 0.9,
-          "weather_code": 73
+          "high_f": 27.1,
+          "low_f": 21.3,
+          "snowfall_in": 0.7,
+          "weather_code": 75
         },
         {
           "date": "2026-12-12",
-          "high_f": 39.8,
-          "low_f": 11.2,
+          "high_f": 35.9,
+          "low_f": 13.4,
+          "snowfall_in": 0.0,
+          "weather_code": 71
+        },
+        {
+          "date": "2026-12-13",
+          "high_f": 40.3,
+          "low_f": 19.6,
           "snowfall_in": 0.0,
           "weather_code": 3
+        },
+        {
+          "date": "2026-12-14",
+          "high_f": 41.3,
+          "low_f": 29.6,
+          "snowfall_in": 0.0,
+          "weather_code": 63
         }
       ],
       "base_depth_in": null,
@@ -2345,68 +2345,68 @@
       "lifts_total": null
     },
     "wintergreen": {
-      "updated_at": "2026-12-06T18:47:21.766864+00:00",
+      "updated_at": "2026-12-08T21:59:06.897228+00:00",
       "source": "Open-Meteo modeled weather",
       "current": {
-        "time": "2026-12-06T13:45",
+        "time": "2026-12-08T16:45",
         "interval": 900,
-        "temperature_2m": 45.3,
-        "relative_humidity_2m": 100,
-        "apparent_temperature": 39.8,
-        "wind_speed_10m": 10.1,
+        "temperature_2m": 40.1,
+        "relative_humidity_2m": 50,
+        "apparent_temperature": 33.0,
+        "wind_speed_10m": 4.9,
         "snowfall": 0.0,
-        "weather_code": 45
+        "weather_code": 1
       },
       "recent_snowfall_24h_in": 0.0,
       "daily": [
         {
-          "date": "2026-12-06",
-          "high_f": 52.9,
-          "low_f": 45.1,
-          "snowfall_in": 0.0,
-          "weather_code": 65
-        },
-        {
-          "date": "2026-12-07",
-          "high_f": 53.5,
-          "low_f": 29.2,
-          "snowfall_in": 0.0,
-          "weather_code": 65
-        },
-        {
           "date": "2026-12-08",
-          "high_f": 44.7,
-          "low_f": 26.1,
+          "high_f": 46.0,
+          "low_f": 29.0,
           "snowfall_in": 0.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-09",
-          "high_f": 40.9,
-          "low_f": 31.9,
+          "high_f": 45.5,
+          "low_f": 35.2,
           "snowfall_in": 0.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-10",
-          "high_f": 35.6,
-          "low_f": 30.9,
+          "high_f": 42.7,
+          "low_f": 30.2,
           "snowfall_in": 0.0,
-          "weather_code": 53
+          "weather_code": 51
         },
         {
           "date": "2026-12-11",
-          "high_f": 35.4,
-          "low_f": 23.4,
+          "high_f": 38.9,
+          "low_f": 25.5,
+          "snowfall_in": 0.0,
+          "weather_code": 71
+        },
+        {
+          "date": "2026-12-12",
+          "high_f": 42.8,
+          "low_f": 22.6,
           "snowfall_in": 0.0,
           "weather_code": 3
         },
         {
-          "date": "2026-12-12",
-          "high_f": 44.0,
-          "low_f": 22.7,
+          "date": "2026-12-13",
+          "high_f": 42.9,
+          "low_f": 27.9,
           "snowfall_in": 0.0,
-          "weather_code": 0
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-14",
+          "high_f": 49.4,
+          "low_f": 33.2,
+          "snowfall_in": 0.0,
+          "weather_code": 65
         }
       ],
       "base_depth_in": null,
@@ -2416,68 +2416,68 @@
       "lifts_total": null
     },
     "massanutten": {
-      "updated_at": "2026-12-06T18:47:22.093521+00:00",
+      "updated_at": "2026-12-08T21:59:07.263674+00:00",
       "source": "Open-Meteo modeled weather",
       "current": {
-        "time": "2026-12-06T13:45",
+        "time": "2026-12-08T16:45",
         "interval": 900,
-        "temperature_2m": 53.3,
-        "relative_humidity_2m": 84,
-        "apparent_temperature": 48.9,
-        "wind_speed_10m": 9.4,
+        "temperature_2m": 46.5,
+        "relative_humidity_2m": 39,
+        "apparent_temperature": 39.0,
+        "wind_speed_10m": 6.0,
         "snowfall": 0.0,
-        "weather_code": 3
+        "weather_code": 0
       },
       "recent_snowfall_24h_in": 0.0,
       "daily": [
         {
-          "date": "2026-12-06",
-          "high_f": 56.1,
-          "low_f": 50.1,
-          "snowfall_in": 0.0,
-          "weather_code": 61
-        },
-        {
-          "date": "2026-12-07",
-          "high_f": 57.1,
-          "low_f": 32.6,
-          "snowfall_in": 0.0,
-          "weather_code": 63
-        },
-        {
           "date": "2026-12-08",
-          "high_f": 49.9,
-          "low_f": 29.4,
+          "high_f": 50.3,
+          "low_f": 26.3,
           "snowfall_in": 0.0,
-          "weather_code": 3
+          "weather_code": 45
         },
         {
           "date": "2026-12-09",
-          "high_f": 46.8,
-          "low_f": 33.3,
+          "high_f": 51.8,
+          "low_f": 38.2,
           "snowfall_in": 0.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-10",
-          "high_f": 39.1,
-          "low_f": 34.4,
+          "high_f": 48.6,
+          "low_f": 35.0,
+          "snowfall_in": 0.0,
+          "weather_code": 53
+        },
+        {
+          "date": "2026-12-11",
+          "high_f": 42.8,
+          "low_f": 28.4,
           "snowfall_in": 0.0,
           "weather_code": 51
         },
         {
-          "date": "2026-12-11",
-          "high_f": 41.4,
-          "low_f": 27.6,
+          "date": "2026-12-12",
+          "high_f": 45.9,
+          "low_f": 27.3,
+          "snowfall_in": 0.0,
+          "weather_code": 0
+        },
+        {
+          "date": "2026-12-13",
+          "high_f": 50.3,
+          "low_f": 32.0,
           "snowfall_in": 0.0,
           "weather_code": 3
         },
         {
-          "date": "2026-12-12",
-          "high_f": 48.5,
-          "low_f": 26.0,
+          "date": "2026-12-14",
+          "high_f": 53.4,
+          "low_f": 38.3,
           "snowfall_in": 0.0,
-          "weather_code": 0
+          "weather_code": 63
         }
       ],
       "base_depth_in": null,
@@ -2487,68 +2487,68 @@
       "lifts_total": null
     },
     "beech-mountain": {
-      "updated_at": "2026-12-06T18:47:22.421485+00:00",
+      "updated_at": "2026-12-08T21:59:07.629302+00:00",
       "source": "Open-Meteo modeled weather",
       "current": {
-        "time": "2026-12-06T13:45",
+        "time": "2026-12-08T16:45",
         "interval": 900,
-        "temperature_2m": 48.9,
-        "relative_humidity_2m": 94,
-        "apparent_temperature": 41.4,
-        "wind_speed_10m": 16.1,
+        "temperature_2m": 40.5,
+        "relative_humidity_2m": 46,
+        "apparent_temperature": 32.8,
+        "wind_speed_10m": 6.0,
         "snowfall": 0.0,
-        "weather_code": 51
+        "weather_code": 3
       },
       "recent_snowfall_24h_in": 0.0,
       "daily": [
         {
-          "date": "2026-12-06",
-          "high_f": 54.4,
-          "low_f": 43.6,
-          "snowfall_in": 0.0,
-          "weather_code": 65
-        },
-        {
-          "date": "2026-12-07",
-          "high_f": 52.3,
-          "low_f": 29.3,
-          "snowfall_in": 0.0,
-          "weather_code": 51
-        },
-        {
           "date": "2026-12-08",
-          "high_f": 46.1,
-          "low_f": 30.1,
+          "high_f": 47.4,
+          "low_f": 33.4,
           "snowfall_in": 0.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-09",
-          "high_f": 39.4,
-          "low_f": 32.1,
+          "high_f": 44.0,
+          "low_f": 34.2,
           "snowfall_in": 0.0,
-          "weather_code": 51
+          "weather_code": 71
         },
         {
           "date": "2026-12-10",
-          "high_f": 37.0,
-          "low_f": 28.2,
-          "snowfall_in": 0.0,
-          "weather_code": 61
+          "high_f": 41.1,
+          "low_f": 27.7,
+          "snowfall_in": 0.4,
+          "weather_code": 75
         },
         {
           "date": "2026-12-11",
-          "high_f": 28.9,
-          "low_f": 18.9,
-          "snowfall_in": 1.2,
+          "high_f": 27.7,
+          "low_f": 13.5,
+          "snowfall_in": 1.7,
           "weather_code": 75
         },
         {
           "date": "2026-12-12",
-          "high_f": 42.4,
-          "low_f": 19.1,
+          "high_f": 38.5,
+          "low_f": 12.4,
           "snowfall_in": 0.0,
           "weather_code": 3
+        },
+        {
+          "date": "2026-12-13",
+          "high_f": 36.9,
+          "low_f": 22.6,
+          "snowfall_in": 0.0,
+          "weather_code": 55
+        },
+        {
+          "date": "2026-12-14",
+          "high_f": 51.7,
+          "low_f": 36.9,
+          "snowfall_in": 0.0,
+          "weather_code": 63
         }
       ],
       "base_depth_in": null,
@@ -2558,68 +2558,68 @@
       "lifts_total": null
     },
     "boyne-mountain": {
-      "updated_at": "2026-12-06T18:47:22.749222+00:00",
+      "updated_at": "2026-12-08T21:59:07.993963+00:00",
       "source": "Open-Meteo modeled weather",
       "current": {
-        "time": "2026-12-06T13:45",
+        "time": "2026-12-08T16:45",
         "interval": 900,
-        "temperature_2m": 45.0,
-        "relative_humidity_2m": 97,
-        "apparent_temperature": 42.1,
-        "wind_speed_10m": 3.4,
+        "temperature_2m": 36.8,
+        "relative_humidity_2m": 84,
+        "apparent_temperature": 29.4,
+        "wind_speed_10m": 8.5,
         "snowfall": 0.0,
-        "weather_code": 63
+        "weather_code": 3
       },
       "recent_snowfall_24h_in": 0.0,
       "daily": [
         {
-          "date": "2026-12-06",
-          "high_f": 45.6,
-          "low_f": 36.7,
-          "snowfall_in": 0.0,
-          "weather_code": 63
-        },
-        {
-          "date": "2026-12-07",
-          "high_f": 36.7,
-          "low_f": 32.0,
-          "snowfall_in": 0.2,
-          "weather_code": 75
-        },
-        {
           "date": "2026-12-08",
           "high_f": 40.0,
-          "low_f": 32.3,
+          "low_f": 29.8,
           "snowfall_in": 0.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-09",
-          "high_f": 43.0,
-          "low_f": 31.6,
+          "high_f": 45.7,
+          "low_f": 32.5,
           "snowfall_in": 0.0,
-          "weather_code": 3
+          "weather_code": 1
         },
         {
           "date": "2026-12-10",
-          "high_f": 39.6,
-          "low_f": 33.0,
-          "snowfall_in": 0.1,
-          "weather_code": 71
+          "high_f": 40.5,
+          "low_f": 32.8,
+          "snowfall_in": 0.0,
+          "weather_code": 73
         },
         {
           "date": "2026-12-11",
-          "high_f": 37.0,
-          "low_f": 31.1,
+          "high_f": 36.6,
+          "low_f": 31.9,
+          "snowfall_in": 0.0,
+          "weather_code": 51
+        },
+        {
+          "date": "2026-12-12",
+          "high_f": 43.7,
+          "low_f": 31.0,
           "snowfall_in": 0.0,
           "weather_code": 3
         },
         {
-          "date": "2026-12-12",
-          "high_f": 43.9,
-          "low_f": 32.5,
+          "date": "2026-12-13",
+          "high_f": 45.3,
+          "low_f": 35.7,
           "snowfall_in": 0.0,
-          "weather_code": 3
+          "weather_code": 71
+        },
+        {
+          "date": "2026-12-14",
+          "high_f": 35.7,
+          "low_f": 25.7,
+          "snowfall_in": 2.8,
+          "weather_code": 75
         }
       ],
       "base_depth_in": null,
@@ -2629,66 +2629,66 @@
       "lifts_total": null
     },
     "lutsen": {
-      "updated_at": "2026-12-06T18:47:23.077291+00:00",
+      "updated_at": "2026-12-08T21:59:08.360301+00:00",
       "source": "Open-Meteo modeled weather",
       "current": {
-        "time": "2026-12-06T12:45",
+        "time": "2026-12-08T15:45",
         "interval": 900,
-        "temperature_2m": 33.5,
-        "relative_humidity_2m": 84,
-        "apparent_temperature": 22.9,
-        "wind_speed_10m": 15.0,
+        "temperature_2m": 33.4,
+        "relative_humidity_2m": 72,
+        "apparent_temperature": 25.8,
+        "wind_speed_10m": 6.8,
         "snowfall": 0.0,
-        "weather_code": 3
+        "weather_code": 0
       },
-      "recent_snowfall_24h_in": 0.1,
+      "recent_snowfall_24h_in": 0.0,
       "daily": [
-        {
-          "date": "2026-12-06",
-          "high_f": 37.2,
-          "low_f": 25.6,
-          "snowfall_in": 0.1,
-          "weather_code": 73
-        },
-        {
-          "date": "2026-12-07",
-          "high_f": 28.5,
-          "low_f": 21.5,
-          "snowfall_in": 0.0,
-          "weather_code": 3
-        },
         {
           "date": "2026-12-08",
           "high_f": 36.4,
-          "low_f": 23.6,
+          "low_f": 21.0,
           "snowfall_in": 0.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-09",
-          "high_f": 40.6,
-          "low_f": 32.5,
+          "high_f": 34.9,
+          "low_f": 25.7,
           "snowfall_in": 0.0,
-          "weather_code": 51
+          "weather_code": 3
         },
         {
           "date": "2026-12-10",
-          "high_f": 33.7,
-          "low_f": 27.5,
+          "high_f": 35.9,
+          "low_f": 28.5,
           "snowfall_in": 0.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-11",
-          "high_f": 36.8,
+          "high_f": 35.9,
           "low_f": 26.6,
           "snowfall_in": 0.0,
-          "weather_code": 45
+          "weather_code": 3
         },
         {
           "date": "2026-12-12",
-          "high_f": 38.0,
-          "low_f": 30.2,
+          "high_f": 39.8,
+          "low_f": 33.8,
+          "snowfall_in": 0.0,
+          "weather_code": 53
+        },
+        {
+          "date": "2026-12-13",
+          "high_f": 33.8,
+          "low_f": 25.6,
+          "snowfall_in": 0.0,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-14",
+          "high_f": 32.3,
+          "low_f": 23.5,
           "snowfall_in": 0.0,
           "weather_code": 3
         }
@@ -2700,67 +2700,67 @@
       "lifts_total": null
     },
     "alyeska": {
-      "updated_at": "2026-12-06T18:47:23.404726+00:00",
+      "updated_at": "2026-12-08T21:59:08.725604+00:00",
       "source": "Open-Meteo modeled weather",
       "current": {
-        "time": "2026-12-06T09:45",
+        "time": "2026-12-08T12:45",
         "interval": 900,
-        "temperature_2m": 27.8,
-        "relative_humidity_2m": 82,
-        "apparent_temperature": 21.9,
-        "wind_speed_10m": 2.1,
-        "snowfall": 0.007,
-        "weather_code": 71
+        "temperature_2m": 32.3,
+        "relative_humidity_2m": 84,
+        "apparent_temperature": 26.7,
+        "wind_speed_10m": 2.7,
+        "snowfall": 0.0,
+        "weather_code": 51
       },
-      "recent_snowfall_24h_in": 0.0,
+      "recent_snowfall_24h_in": 0.1,
       "daily": [
         {
-          "date": "2026-12-06",
-          "high_f": 35.2,
-          "low_f": 25.1,
-          "snowfall_in": 0.1,
-          "weather_code": 71
-        },
-        {
-          "date": "2026-12-07",
-          "high_f": 37.6,
-          "low_f": 33.7,
-          "snowfall_in": 0.0,
-          "weather_code": 63
-        },
-        {
           "date": "2026-12-08",
-          "high_f": 33.6,
-          "low_f": 29.2,
-          "snowfall_in": 0.8,
+          "high_f": 35.9,
+          "low_f": 28.9,
+          "snowfall_in": 0.1,
           "weather_code": 85
         },
         {
           "date": "2026-12-09",
-          "high_f": 33.5,
-          "low_f": 25.9,
-          "snowfall_in": 0.0,
-          "weather_code": 51
+          "high_f": 31.9,
+          "low_f": 10.2,
+          "snowfall_in": 0.1,
+          "weather_code": 71
         },
         {
           "date": "2026-12-10",
-          "high_f": 25.8,
-          "low_f": 13.7,
+          "high_f": 18.2,
+          "low_f": 7.4,
           "snowfall_in": 0.0,
           "weather_code": 45
         },
         {
           "date": "2026-12-11",
-          "high_f": 34.5,
-          "low_f": 14.2,
-          "snowfall_in": 0.7,
-          "weather_code": 85
+          "high_f": 34.2,
+          "low_f": 18.3,
+          "snowfall_in": 0.4,
+          "weather_code": 73
         },
         {
           "date": "2026-12-12",
-          "high_f": 34.5,
-          "low_f": 29.0,
+          "high_f": 38.0,
+          "low_f": 27.5,
+          "snowfall_in": 0.4,
+          "weather_code": 73
+        },
+        {
+          "date": "2026-12-13",
+          "high_f": 32.3,
+          "low_f": 21.9,
           "snowfall_in": 0.2,
+          "weather_code": 85
+        },
+        {
+          "date": "2026-12-14",
+          "high_f": 33.2,
+          "low_f": 25.7,
+          "snowfall_in": 0.3,
           "weather_code": 73
         }
       ],
@@ -2771,68 +2771,68 @@
       "lifts_total": null
     },
     "palisades-tahoe": {
-      "updated_at": "2026-12-06T18:47:30.066480+00:00",
+      "updated_at": "2026-12-08T21:59:16.129108+00:00",
       "source": "Open-Meteo modeled weather",
       "current": {
-        "time": "2026-12-06T10:45",
+        "time": "2026-12-08T13:45",
         "interval": 900,
-        "temperature_2m": 32.4,
-        "relative_humidity_2m": 75,
-        "apparent_temperature": 25.2,
-        "wind_speed_10m": 5.9,
+        "temperature_2m": 42.7,
+        "relative_humidity_2m": 40,
+        "apparent_temperature": 35.4,
+        "wind_speed_10m": 4.6,
         "snowfall": 0.0,
-        "weather_code": 3
+        "weather_code": 0
       },
       "recent_snowfall_24h_in": 0.0,
       "daily": [
         {
-          "date": "2026-12-06",
-          "high_f": 34.8,
-          "low_f": 17.7,
-          "snowfall_in": 0.0,
-          "weather_code": 45
-        },
-        {
-          "date": "2026-12-07",
-          "high_f": 37.3,
-          "low_f": 17.7,
-          "snowfall_in": 0.0,
-          "weather_code": 3
-        },
-        {
           "date": "2026-12-08",
-          "high_f": 39.2,
-          "low_f": 17.8,
+          "high_f": 42.9,
+          "low_f": 20.4,
           "snowfall_in": 0.0,
-          "weather_code": 3
+          "weather_code": 1
         },
         {
           "date": "2026-12-09",
-          "high_f": 42.3,
-          "low_f": 22.4,
+          "high_f": 44.2,
+          "low_f": 30.2,
           "snowfall_in": 0.0,
-          "weather_code": 45
+          "weather_code": 3
         },
         {
           "date": "2026-12-10",
-          "high_f": 44.4,
-          "low_f": 24.0,
+          "high_f": 45.3,
+          "low_f": 28.9,
           "snowfall_in": 0.0,
-          "weather_code": 3
+          "weather_code": 0
         },
         {
           "date": "2026-12-11",
-          "high_f": 36.2,
-          "low_f": 18.0,
+          "high_f": 34.2,
+          "low_f": 19.8,
+          "snowfall_in": 0.1,
+          "weather_code": 85
+        },
+        {
+          "date": "2026-12-12",
+          "high_f": 33.4,
+          "low_f": 20.8,
           "snowfall_in": 0.0,
           "weather_code": 3
         },
         {
-          "date": "2026-12-12",
-          "high_f": 34.7,
-          "low_f": 19.4,
+          "date": "2026-12-13",
+          "high_f": 39.7,
+          "low_f": 21.6,
           "snowfall_in": 0.0,
           "weather_code": 3
+        },
+        {
+          "date": "2026-12-14",
+          "high_f": 44.2,
+          "low_f": 23.8,
+          "snowfall_in": 0.0,
+          "weather_code": 2
         }
       ],
       "base_depth_in": null,
@@ -2842,68 +2842,68 @@
       "lifts_total": null
     },
     "whiteface": {
-      "updated_at": "2026-12-06T18:47:20.450772+00:00",
+      "updated_at": "2026-12-08T21:59:05.428752+00:00",
       "source": "Open-Meteo modeled weather",
       "current": {
-        "time": "2026-12-06T13:45",
+        "time": "2026-12-08T16:45",
         "interval": 900,
-        "temperature_2m": 37.3,
-        "relative_humidity_2m": 46,
-        "apparent_temperature": 30.0,
-        "wind_speed_10m": 4.4,
+        "temperature_2m": 34.5,
+        "relative_humidity_2m": 72,
+        "apparent_temperature": 27.6,
+        "wind_speed_10m": 5.5,
         "snowfall": 0.0,
-        "weather_code": 3
+        "weather_code": 1
       },
       "recent_snowfall_24h_in": 0.0,
       "daily": [
         {
-          "date": "2026-12-06",
-          "high_f": 39.5,
-          "low_f": 21.0,
+          "date": "2026-12-08",
+          "high_f": 38.0,
+          "low_f": 32.1,
           "snowfall_in": 0.0,
           "weather_code": 51
         },
         {
-          "date": "2026-12-07",
-          "high_f": 53.0,
-          "low_f": 23.8,
-          "snowfall_in": 0.3,
-          "weather_code": 75
-        },
-        {
-          "date": "2026-12-08",
-          "high_f": 36.7,
-          "low_f": 19.9,
-          "snowfall_in": 0.1,
-          "weather_code": 73
-        },
-        {
           "date": "2026-12-09",
-          "high_f": 34.8,
-          "low_f": 28.1,
+          "high_f": 36.3,
+          "low_f": 32.9,
           "snowfall_in": 0.0,
           "weather_code": 53
         },
         {
           "date": "2026-12-10",
-          "high_f": 42.9,
-          "low_f": 27.3,
+          "high_f": 41.4,
+          "low_f": 31.3,
           "snowfall_in": 0.0,
-          "weather_code": 45
+          "weather_code": 3
         },
         {
           "date": "2026-12-11",
-          "high_f": 38.6,
-          "low_f": 29.4,
+          "high_f": 35.4,
+          "low_f": 32.2,
           "snowfall_in": 0.0,
           "weather_code": 51
         },
         {
           "date": "2026-12-12",
-          "high_f": 34.9,
-          "low_f": 27.7,
-          "snowfall_in": 0.1,
-          "weather_code": 71
+          "high_f": 32.6,
+          "low_f": 25.8,
+          "snowfall_in": 0.2,
+          "weather_code": 85
+        },
+        {
+          "date": "2026-12-13",
+          "high_f": 45.4,
+          "low_f": 26.2,
+          "snowfall_in": 0.0,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-14",
+          "high_f": 51.9,
+          "low_f": 35.2,
+          "snowfall_in": 0.0,
+          "weather_code": 63
         }
       ],
       "base_depth_in": null,
